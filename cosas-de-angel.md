@@ -29,7 +29,9 @@ Para la gestión de la depuración de código, hemos seguido el siguiente proced
 Cuando un usuario encuentra un bug en el sistema que quiera notificar, crea la Issue con los siguientes datos:
 
 **Fecha de inicio**: dd/mm/YYYY
+
 **Descripción**: Descripción detallada del problema. Salvo que la forma de obtener el bug sea un caso excepcional, el esquema a seguir, como podemos ver en la [wiki del grupo](https://github.com/EGC-Decide/locaste/wiki/Gesti%C3%B3n-de-las-incidencias#pasos-que-reproducen-el-problema), es el siguiente:
+
     1.x
     2.y
     3.z
