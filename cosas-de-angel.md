@@ -44,3 +44,9 @@ Además, la issue tendrá que tener la etiqueta asignada de bug, la etiqueta del
 
 A partir de ese momento, la gestión de la issue se realiza según lo expuesto en el apartado anterior.
 Podemos ver un ejemplo de gestión de depuración en la issue [#77](https://github.com/EGC-Decide/locaste/issues/77).
+
+
+
+## Mapa de herramientas
+
+![Mapa de herramientas](https://imgur.com/a/xbL0QDF)
