@@ -24,11 +24,13 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 
 * En cuanto a las liberaciones, siempre irán relacionadas a una tag. Las tags hacen referencia a las distintas versiones 
   del proyecto y están enlazadas con commits.
-  Para más información acerca de cómo administrar las liberaciones en Github ver.  
-  Se puede ver un ejemplo de liberación en LINK. (VERIFICAR).
-  * La licencia elegida para el proyecto Decide-Locaste es una licencia de tipo copyleft, en concreto la AGPL 3.0. Esta 
-    licencia entre otras cosas especifica que el trabajo desarrollado a partir de código que esté bajo ella, debe seguir 
-    teniendo la misma licencia. Por lo tanto, no podemos cambiarla ya que el proyecto parte de un fork de Decide que 
+  Para más información acerca de cómo administrar las liberaciones en Github 
+  [ver](https://help.github.com/articles/creating-releases/).  
+  Se puede ver un ejemplo de liberación en LINK. (VERIFICAR)
+  * La licencia elegida para el proyecto Decide-Locaste es una licencia de tipo copyleft, en concreto la 
+    [AGPL 3.0](https://www.gnu.org/licenses/agpl-3.0.en.html). Esta licencia entre otras cosas especifica que el trabajo 
+    desarrollado a partir de código que esté bajo ella, debe seguir teniendo la misma licencia. Por lo tanto, no podemos 
+    cambiarla ya que el proyecto parte de un fork de Decide que 
     cuenta con una licencia de este tipo.
 
 * Sobre la política de nombrado e identificación que hemos seguido para las versiones de los entregables, el patrón 
@@ -40,17 +42,18 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 * El proceso seguido para el despliegue automático de la aplicación se iniciará una vez haya pasado correctamente las 
   pruebas de integración continua. Para que este proceso forme parte de las fases de integración continua, hay que seguir 
   una serie de pasos:  
-  1. Crear una nueva app en Heroku, configurar el Procfile y realizar los cambios necesarios al archivo _settings.py_  
-     más información
-  2. Añadir la información necesaria al archivo .travis.yml para la creación de un nuevo trabajo asociado a la plataforma 
-     de despliegue, en este caso Heroku. Este nuevo trabajo se deberá ejecutar una vez los tests de la aplicación hayan 
-     pasado correctamente. En el trabajo se deberá indicar entre otras cosas la api_key de Heroku, la cual podemos obtener 
-     estando logeados en la cuenta de Heroku con la que hemos creado la app en el primer paso, estando en la carpeta del 
-     repositorio de Github y utilizando el comando `travis encrypt $(heroku auth:token)`  
+  1. Crear una nueva app en Heroku, configurar el Procfile y realizar los cambios necesarios al archivo _settings.py_.
+     [Más información.](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_(Heroku))
+  2. Añadir la información necesaria al archivo _.travis.yml_ para la creación de un nuevo trabajo asociado a la 
+     plataforma de despliegue, en este caso Heroku. Este nuevo trabajo se deberá ejecutar una vez los tests de la 
+     aplicación hayan pasado correctamente. En el trabajo se deberá indicar entre otras cosas la api_key de Heroku, la 
+     cual podemos obtener estando logeados en la cuenta de Heroku con la que hemos creado la app en el primer paso, 
+     estando en la carpeta del repositorio de Github y utilizando el comando `travis encrypt $(heroku auth:token)`  
 
-  También habría que configurar varias opciones en la web de Heroku, un tutorial útil
-  para entender estos pasos puede ser este. Una vez configurado todo lo necesario, al realizar un push a la rama master 
-  veremos como pasa automáticamente por las diferentes fases hasta desplegarse.  
+  También habría que configurar varias opciones en la web de Heroku, un tutorial útil para entender estos pasos puede ser 
+  [este](https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f). Una vez 
+  configurado todo lo necesario, al realizar un push a la rama master veremos como pasa automáticamente por las diferentes 
+  fases hasta desplegarse.  
   (PONER FOTOS EVIDENCIA TRAVIS CON HEROKU)  
   En el caso de querer crear un super usuario de Django, estando logeados en la cuenta propietaria de la app se utilizaría 
   el comando `heroku run -a appname 'cd decide && python manage.py createsuperuser'`
@@ -81,16 +84,32 @@ También deberemos de incluir estos dos paquetes en el _requirements.txt_ para q
 
 Añadimos `rest-auth, django.contrib.sites, allauth, allauth.account` y `rest_auth.registration` a la lista de `INSTALLED_APPS` y `SITE_ID = 1` en el archivo _settings.py_ de Django.  
 
-En el archivo _urls.py_ de authentication metemos dos nuevas URL `path('signup/',include('rest_auth.registration.urls'))` que apunta a la API a la que se le enviarán los datos en JSON y `path('sign-up/', SignupView.as_view(), name="signUp")` a la que asociaremos un html en el que se creará:
+```
+INSTALLED_APPS = [
+   ......,
+   'rest_auth',
+   'rest_auth.registration',
+   'django.contrib.sites',
+   'allauth',
+   'allauth.account',
+   ......
+]
+SITE_ID = 1
+```
+
+En el archivo _urls.py_ de authentication metemos dos nuevas URL `path('signup/',include('rest_auth.registration.urls'))` que apunta a la API a la que se le enviarán los datos en JSON y `path('sign-up/', SignupView.as_view(), name="signUp")` a la que asociaremos un 
+[html](https://github.com/EGC-Decide/locaste/blob/master/decide/authentication/templates/signup.html) en el que se creará:
 * Un formulario para que el usuario introduzca los datos necesarios para registrarse
 * Métodos en JavaScript para mandar y recibir información sobre el usuario.
 
 Haremos `python manage.py migrate` para crear lo necesario en la base de datos.
 Ahora para subir estos cambios a la rama authentication del repositorio remoto haríamos:
 
-`git add .`  
-`git commit -m “-Este mensaje dependerá del formato de los commits acordado-”`  
-`git push`  
+```
+git add .  
+git commit -m “-Este mensaje dependerá del formato de los commits acordado-”  
+git push
+```  
 
 Con esto, y si no hay que resolver conflictos, tendríamos la función de registro en el repositorio remoto para que los demás utilicen nuestro código. Ahora nos pasariamos a la rama dev mediante el comando `git checkout dev` , actualizamos la rama en local con `git pull` y hacemos `git merge authentication` para integrar los cambios realizados anteriormente con la rama dev. Haríamos `git push` para subir los cambios en este caso a la rama dev. Por último, el coordinador de alguno de los subsistemas deberá hacer y aceptar un Pull Request de dev a master para integrar los cambios realizados en dev con la rama master.
 
