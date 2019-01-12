@@ -49,4 +49,4 @@ Podemos ver un ejemplo de gestión de depuración en la issue [#77](https://gith
 
 ## Mapa de herramientas
 
-![Mapa de herramientas](https://imgur.com/I52MvUA)
+![Mapa de herramientas](https://i.imgur.com/I52MvUA.png)
