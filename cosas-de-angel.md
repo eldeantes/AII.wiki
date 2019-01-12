@@ -8,15 +8,14 @@ Durante el desarrollo del proyecto cada miembro ha usado uno de los dos siguient
   procesos de gestión de código.
 
 
-* [Atom](https://atom.io/)(versión 1.34.0). Por sí solo, Atom no es un entorno de desarrollo. Para convertirlo en uno, se han añadido los 
-  paquetes indicados en [Atom IDE](https://ide.atom.io/).
+* [Atom](https://atom.io/)(versión 1.34.0). Por sí solo, Atom no es un entorno de desarrollo. Para convertirlo en uno, se han añadido los paquetes indicados en [Atom IDE](https://ide.atom.io/).
 
   Una vez que se descargue y se instale Atom, tendremos que añadir los paquetes indicados en el enlace anterior para 
   convertirlo en un entorno de desarrollo.
   Para ello, seleccionamos la opción “Install Package” en la pestaña de bienvenida. En la nueva ventana, deberemos 
   introducir el nombre de los paquetes a instalar:
-    1. atom-ide-gui ersión 0.13)
-    2. ide-python (v1ión 1.2.0)
+    1. atom-ide-gui (versión 0.13)
+    2. ide-python (versión 1.2.0)
 
 Al tratarse de una herramienta desarrollada por GitHub, Atom no necesita ningún paquete externo para integrarse con git.
 
