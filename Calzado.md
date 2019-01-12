@@ -42,7 +42,7 @@ Una vez pasamos de nota a issue vemos lo siguiente.
 
 Aquí debió aportarse información adicional si fue necesaria y en el apartado “Labels” se añadió cada una de las etiquetas para describir lo que hemos hablado anteriormente. Se pueden enumerar de la siguiente manera:
 
-####Categorías
+#### 1.2 Categorías
 
 Se emplean las que ya trae GitHub, estas son:
 
@@ -63,13 +63,51 @@ display: subsistema de visualización.
 postproc: subsistema de post-procesado de votos.
 voting: subsistema de votación.
 
-Prioridades
+#### 1.3 Prioridades
 
 Los tipos de prioridades que existen son los siguientes:
 critical: máxima prioridad lo que requiere que se solucione de inmediato.
-high: requiere que se solucione en el periodo de tiempo de uno a tres días.
+* high: requiere que se solucione en el periodo de tiempo de uno a tres días.
 neutral: requiere que se solucione en un periodo de tiempo de tres a siete días.
-low: no se requiere un tiempo de solución específico y es posible ni siquiera solucionarlo.
+* low: no se requiere un tiempo de solución específico y es posible ni siquiera solucionarlo.
 
 Luego en el apartado “Assignees” se definía al dueño y al encargado de la incidencia.
 
+### 2.  Incidencia en desarrollo 
+Una persona que quiso llevar a cabo la solución de la incidencia tenía que informar a su coordinador para poder realizarlo y este ponerse en contacto con los demás jefes para que pudieran estar al tanto de la situación de esta. Una vez se aceptó la nota (guardada en la web de la ilustración x) debía moverse al siguiente estado: WIP definido anteriormente en el paso 1.
+
+Durante el desarrollo de una incidencia se llevaron a cabo procesos de “gestión del código fuente”, más información en el apartado con el título.
+
+### 3. Revisión de la incidencia
+
+Una vez el encargado de la incidencia consideraba solucionado el problema, informaba nuevamente al coordinador de su subsistema y la nota pasaba a la tabla de “In review”. Entonces, coordinador comenzaba con las labores de revisión en las cuales, probaba el trabajo realizado y hacía una serie de pruebas para validar que se cumplía con lo requerido e incluso se comunicaba con el dueño de la incidencia para validar el criterio de aceptación que se exigía. 
+
+
+### 4. Revisión de la incidencia
+
+Cuando se tiene plena garantía de que el trabajo está bien hecho, se llevaban a cabo procesos de “Integración Continua” (Ver el apartado con este título) y el coordinador del subsistema al que se refería la incidencia la cerraba y la nota pasaba al estado “Done” (Ver el tablero en la ilustración x).
+
+##Gestión de la construcción e integración continua(Calzado)
+### 1.Dependencias
+
+Para la construcción de dependencias de herramientas, cada subsistema que ha ido necesitando instalar nuevos paquetes o librerías lo ha escrito en el archivo “requirements.txt” para que los demás pudiéramos tener instalados dichos componentes también escribiendo:
+
+`-pip -r requirements.txt`
+
+o para los que usan python3
+
+`-pip3 -r requirements.txt`
+
+### 2. Estructura de Integración
+
+El modelo de integración empleado ha sido “Sandwich” como se puede ver en la Ilustración x. Esto ha sido así debido a los diversos módulos que componían decide y a la necesidad de realizar cambios por todos los equipos. De esta forma se fueron integrando cambios según los distintos subsistemas querían, eso sí, siempre se informaba previamente a los demás coordinadores
+
+<p align="center">
+   <img width="560" height="200" src="https://i.imgur.com/hNZPxMZ.png">
+   <br>
+   Ilustración 7: Modelo de Integración
+</p>
+
+### 3. Proceso
+
+Tras realizar una subida a alguna de las ramas principales de cada subsistema (aunque podía usarse en otra rama si se consideraba necesario), se usaba la herramienta Travis CI para realizar las pruebas del proyecto, en caso de que los test no dieran un resultado positivo, no se debía realizar ningún merge con la rama master hasta que el error estuviera solucionado. Tras la ejecución de los test, independientemente del resultado se notifica mediante correo electrónico a cada miembro el resultado. 
