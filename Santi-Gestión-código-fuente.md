@@ -17,22 +17,24 @@ El título del commit no debe superar los 80 caracteres, si fuera necesario exte
 
 **Tipos de commits:**
 
-feat (nueva característica)
+_feat_ (nueva característica)
 
-fix (corrección de bug)
+_fix_ (corrección de bug)
 
-docs (Cambios a documentación)
+_docs_ (Cambios a documentación)
 
-style (formateo de código o cambios en el estilo del mismo)
+_style_ (formateo de código o cambios en el estilo del mismo)
 
-refactor (Refactorización del código)
+_refactor_ (Refactorización del código)
 
-test (Relacionado con tests)
+_test_ (Relacionado con tests)
 
-chore (No hay cambios en el código)
+_chore_ (No hay cambios en el código)
 
 
 
 La frecuencia de los commits no seguía una regla concreta, si no que se dejaba a juicio de cada miembro, normalmente todos hacíamos commit cuando veiamos que teníamos algo funcionando, aunque luego tuviera que ser modificado en caso de errores. Aquí puede verse un ejemplo de commit el cual sigue el formato antes mencionado ver.
 
 La forma de gestionar el repositorio de código era similar a un modelo centralizado en el que todos los miembros trabajaban contra un mismo repositorio central compartido.
+
+https://i.imgur.com/zfR9bgQ.png
