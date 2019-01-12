@@ -37,4 +37,21 @@ La frecuencia de los commits no seguía una regla concreta, si no que se dejaba 
 
 La forma de gestionar el repositorio de código era similar a un modelo centralizado en el que todos los miembros trabajaban contra un mismo repositorio central compartido.
 
-https://i.imgur.com/zfR9bgQ.png
+<p align="center">
+  <img src="https://i.imgur.com/zfR9bgQ.png">
+</p>
+
+<p align="center">
+  Ilustración 5: Modelo centralizado
+</p>
+
+Para llevar a cabo de forma correcta la integración lo hacíamos mediante ramas. Podemos verlo de forma más clara en la Ilustración 5 con un ejemplo de nuestro subsistema. La rama principal era el “master” donde todo lo que había funcionaba y estaba correctamente integrado. Luego había otra rama de desarrollo llamada “dev” en la que se subían las funcionalidades de manera aislada y se realizaba la integración, con el objetivo de detectar fallos antes de llevarlo a master (Para llevar algo de la rama dev a la rama master se hacía mediante pull request, el cual era aceptado por un coordinador de subsistema, que normalmente era aquel que lo crea). A continuación teníamos una rama por cada subsistema, donde cada equipo trabaja de forma aislada y llevaba a cabo sus funcionalidades. Por último de forma opcional se podía crear una rama por funcionalidad para desarrollar ahí la funcionalidad concreta antes de llevarla a la del subsistema. 
+
+<p align="center">
+  <img src="https://i.imgur.com/uzZSbvr.png">
+</p>
+
+<p align="center">
+  Ilustración 5: Modelo centralizado
+</p>
+
