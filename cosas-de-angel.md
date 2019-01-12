@@ -49,4 +49,13 @@ Podemos ver un ejemplo de gestión de depuración en la issue [#77](https://gith
 
 ## Mapa de herramientas
 
-![Mapa de herramientas](https://i.imgur.com/I52MvUA.png)
+   ![Mapa de herramientas](https://i.imgur.com/I52MvUA.png)
+
+
+Las aplicaciones usadas para la gestión de la configuración han sido **Travis CI, git, GitHub y Heroku.**
+
+Mediante el repositorio **git **proporcionado por **GitHub**, el equipo ha gestionado el código de la aplicación y sus incrementos. Mediante la relación entre **git **y **GitHub**, se han podido realizar mejoras, crear y cerrar issues, asignar tareas o identificar y arreglar bugs.
+
+Con cada push de **git **al repositorio remoto, se ha usado **Travis CI** para crear la build de la versión y ejecutar automáticamente los tests. En **GitHub **se ha podido acceder al resultado de dichos tests, así como ver los resultados de cada commit que se hizo.
+
+Finalmente, el código de la versión final de la aplicación se ha desplegado en la nube mediante **Heroku**. Se puede acceder a la aplicación mediante [este enlace](http://locaste-decide.herokuapp.com/).
