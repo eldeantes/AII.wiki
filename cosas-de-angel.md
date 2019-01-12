@@ -31,13 +31,13 @@ Cuando un usuario encuentra un bug en el sistema que quiera notificar, crea la I
 
 **Descripción**: Descripción detallada del problema. Salvo que la forma de obtener el bug sea un caso excepcional, el esquema a seguir, como podemos ver en la [wiki del grupo](https://github.com/EGC-Decide/locaste/wiki/Gesti%C3%B3n-de-las-incidencias#pasos-que-reproducen-el-problema), es el siguiente:
 
-    1.x
-    2.y
-    3.z
+>     1.x
+>     2.y
+>     3.z
 
-   _Salida esperada. Salida real:_
-   _Versiones y sistema operativo que se usa:_
-   _Información adicional:_
+>    _Salida esperada. Salida real:_
+>    _Versiones y sistema operativo que se usa:_
+>    _Información adicional:_
 
 Además, la issue tendrá que tener la etiqueta asignada de bug, la etiqueta del módulo o módulos implicados y la etiqueta de prioridad: critical, high, neutral o low.
 
