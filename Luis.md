@@ -77,14 +77,15 @@ Para finalizar esta sección, comentar que aunque en un primer momento se habló
 A continuación se explicará paso por paso como se llevó a cabo un incremento, en concreto el de añadir la opción para poder registrarte en la aplicación. En el sistema base de Decide solo el administrador puede crear nuevos usuarios que pudieran votar. Por ello, se pedía que una persona pudiera registrarse por sí sola sin la necesidad del administrador.
 
 En nuestro caso como también queríamos incluir en un futuro el inicio de sesión con redes sociales, decidimos cambiar la API de autenticación ya que la que viene de base no lo permite.  
-Creamos la issue, le asociamos las etiquetas correspondientes y la incluímos al proyecto para poder referenciarla en los commits. La ponemos en WIP ya que vamos a empezar a trabajar sobre ella.  
+Creamos la issue, le asociamos las etiquetas correspondientes y la incluímos en el proyecto. En los commits relacionados con esta issue, la referenciaremos p. ej. #2. La ponemos en WIP ya que vamos a empezar a trabajar sobre ella.  
 Con la rama authentication creada en el repositorio local y remoto, lo primero que debemos de hacer es `git checkout authentication`, para que los cambios se realicen sobre esa rama.  
-Después, usando la consola, instalamos los paquetes [django-rest-auth](https://django-rest-auth.readthedocs.io/en/latest/) y [django-allauth](https://django-allauth.readthedocs.io/en/latest/) mediante el comando `pip install django-rest-auth` y `pip install django-allauth`.  
+Después, usando la consola, instalamos los paquetes [django-rest-auth](https://django-rest-auth.readthedocs.io/en/latest/) y [django-allauth](https://django-allauth.readthedocs.io/en/latest/) mediante los comandos  
+`pip install django-rest-auth` y `pip install django-allauth`.  
 También deberemos de incluir estos dos paquetes en el _requirements.txt_ para que a las demás personas también se les instalen al introducir el comando `pip install -r requirements.txt`.
 
 Añadimos `rest-auth, django.contrib.sites, allauth, allauth.account` y `rest_auth.registration` a la lista de `INSTALLED_APPS` y `SITE_ID = 1` en el archivo _settings.py_ de Django.  
 
-```
+```python
 INSTALLED_APPS = [
    ......,
    'rest_auth',
@@ -94,6 +95,7 @@ INSTALLED_APPS = [
    'allauth.account',
    ......
 ]
+
 SITE_ID = 1
 ```
 
