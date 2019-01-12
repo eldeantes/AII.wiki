@@ -19,6 +19,7 @@ Nuestro proyecto se centra en mejorar el módulo de autenticación añadiéndole
 El principal problema que tenía el sistema base respecto a este módulo era que no existía la posibilidad de que una persona pudiera registrarse en la aplicación, teniendo que hacerlo el administrador. Así que, tras dar solución a este problema, seguimos añadiendo otras funcionalidades que fueran útiles para el usuario. Se han implementado solo algunas de las mejoras pensadas, por lo que hay espacio de mejora en el caso de continuar con el proyecto.
 
 ## Gestión de liberaciones, despliegue y entregas
+
 A continuación se explicará cómo se han llevado a cabo las liberaciones, el proceso de despliegue y la entrega del proyecto:
 
 * En cuanto a las liberaciones, siempre irán relacionadas a una tag. Las tags hacen referencia a las distintas versiones 
@@ -69,6 +70,7 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 Para finalizar esta sección, comentar que aunque en un primer momento se habló de realizar más liberaciones, al final solo se ha hecho una y se deberían haber hecho más habitualmente, ya que estas no suponen un problema a la hora de desarrollar el proyecto.
 
 ## Ejercicio de propuesta de cambio
+
 A continuación se explicará paso por paso como se llevó a cabo un incremento, en concreto el de añadir la opción para poder registrarte en la aplicación. En el sistema base de Decide solo el administrador puede crear nuevos usuarios que pudieran votar. Por ello, se pedía que una persona pudiera registrarse por sí sola sin la necesidad del administrador.
 
 En nuestro caso como también queríamos incluir en un futuro el inicio de sesión con redes sociales, decidimos cambiar la API de autenticación ya que la que viene de base no lo permite.  
@@ -95,4 +97,20 @@ Con esto, y si no hay que resolver conflictos, tendríamos la función de regist
 En el caso de usar una herramienta de integración continua, como TravisCI, al hacer un push a una rama o al crear un Pull Request se ejecutarían los tests de la aplicación y si el resultado no es correcto, deberíamos solucionarlo. Si además de esto contamos con despliegue automático en una plataforma como Heroku, no solo se ejecutarían los tests sino que si los pasa y el push se realiza a la rama master, habría una fase de despliegue y podríamos finalmente ver nuestra aplicación desplegada en remoto.
 
 Para finalizar, una vez que el código esté en master, la issue se dará por cerrada automáticamente si se ha hecho lo necesario para ello en el commit o la cerraríamos manualmente para evitar confusiones.
+
+## Conclusiones y trabajo futuro
+
+En general y gracias también al trabajo realizado por los demás subsistemas de Locaste, hemos mejorado bastante el sistema base de Decide. Comentar también que el no tener equipos dedicados al desarrollo de la mixnet o al subsistema de store ha hecho que los demás equipos tengamos que haberle dedicado algo de tiempo también a estos módulos.
+ 
+Como mejoras a realizar en el futuro relacionadas con el subsistema de autenticación se propone:
+* Incorporar la opción de resetear la contraseña, ya que ahora mismo si se comete un error durante el registro en ella, no 
+  se puede cambiar.
+
+* Hacer obligatorio el campo “email” de los usuarios en el registro para hacer que lo
+  verifiquen mediante un enlace a esa dirección de correo.
+
+* Unificar las cuentas (local y social) en una, de forma que puedas iniciar sesión con un usuario local con un determinado 
+  email y si se quiere, también se podría iniciar sesión mediante redes sociales a la misma cuenta si tiene el mismo email 
+  asociado.
+
  
