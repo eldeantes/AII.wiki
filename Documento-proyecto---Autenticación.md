@@ -61,13 +61,10 @@ Este sistema de **software libre** (código en https://github.com/wadobo/decide)
 
 Decide consta de 8 **módulos independientes**, los cuales no dependen de un lenguaje de programación y están **conectados mediante APIs**. Gracias a esto podemos distribuir la carga en diferentes máquinas y se simplifica a la hora de abordar una tarea concreta.
 
-<p align="center">
+<div align="center">
   <img src="https://i.imgur.com/pdr1tQ7.png">
-</p>
-
-<p align="center">
-Ilustración 1: Módulos de Decide
-</p>
+  <h6>Ilustración 1: Módulos de Decide</h6>
+</div>
 
 Como podemos observar en la ilustración, decide se divide en 8 módulos conectados entre ellos más un módulo base que se encarga de las funcionalidades comunes.
 
@@ -159,10 +156,10 @@ Decir previamente que toda la información que se compartió de cara a llevar a 
 
 Cuando sucede una incidencia, la persona que da el reporte tenía que dirigirse al siguiente enlace: [Tablero del proyecto](https://github.com/EGC-Decide/locaste/projects/1). A continuación, mostramos a donde nos lleva:
 
-![Ilustración 2: Tablero de Notas](https://i.imgur.com/xXdJCu4.png)
-<p align="center">
-  Ilustración 2: Tablero de Notas
-</p>
+<div align="center">
+  <img src="https://i.imgur.com/xXdJCu4.png">
+  <h6>Ilustración 2: Tablero de Notas</h6>
+</div>
 
 Aquí podemos observar primero, todo el conjunto de notas referidas a issues que ha llevado a cabo el proyecto. Como segundo, podemos ver los diferentes estados por los que pasó una Issue, el cual se representan en GitHub como tableros. Enumerados serían:
 
@@ -177,20 +174,19 @@ Así pueden resumirse los pasos que se llevaron en la realización de una issue.
 
 Volviendo al paso 1. La persona en esta vista, tuvo que dirigirse al tablero “To do” para añadir una nueva nota (pulsando +) en la que ponía como título de esta un breve resumen de la necesidad o problema y en la descripción toda la información posible que pudiera ayudar a el análisis del problema y cómo actuar ante él.
 
-<p align="center">
-   <img width="360" height="200" src="https://i.imgur.com/zeyAgdp.png">
-   <br>
-   Ilustración 3: Crear Nota
-</p>
+<div align="center">
+  <img width="360" height="200" src="https://i.imgur.com/zeyAgdp.png">
+  <h6>Ilustración 3: Crear Nota</h6>
+</div>
 
 Una vez la crea pulsa “...” para convertirla en issue y poder dotarla de etiquetas que muestren la categoría, prioridades y un rol que se asigne a ella.
 
 Una vez pasamos de nota a issue vemos lo siguiente.
 
-![Ilustración 4: Issue](https://i.imgur.com/fouOE9d.png)
-<p align="center">
-   Ilustración 4: Issue
-</p>
+<div align="center">
+  <img src="https://i.imgur.com/fouOE9d.png">
+  <h6>Ilustración 4: Issue</h6>
+</div>
 
 Aquí debió aportarse información adicional si fue necesaria y en el apartado “Labels” se añadió cada una de las etiquetas para describir lo que hemos hablado anteriormente. Se pueden enumerar de la siguiente manera:
 
@@ -263,9 +259,9 @@ Podemos ver un ejemplo de gestión de depuración en la issue [#77](https://gith
 
 ## 8. Gestión del código fuente
 
-En cuanto a la gestión del código fuente la herramienta que hemos usado es Git como repositorio.
+En cuanto a la gestión del código fuente la herramienta que hemos usado es Git con la plataforma Github para alojar el repositorio.
  
-Con respecto a la frecuencia y cómo hacer commits, decidimos ponernos de acuerdo con el resto de subsistemas, con lo que establecimos un formato para realizar dichos commits:
+Con respecto a cómo hacer commits, decidimos ponernos de acuerdo con el resto de subsistemas, con lo que establecimos un formato para realizar dichos commits:
 
 **Estructura de los commits:**
 
@@ -299,44 +295,38 @@ La frecuencia de los commits no seguía una regla concreta, si no que se dejaba 
 
 La forma de gestionar el repositorio de código era similar a un modelo centralizado en el que todos los miembros trabajaban contra un mismo repositorio central compartido.
 
-<p align="center">
+<div align="center">
   <img src="https://i.imgur.com/zfR9bgQ.png">
-</p>
+  <h6>Ilustración 4: Modelo centralizado</h6>
+</div>
 
-<p align="center">
-  Ilustración 5: Modelo centralizado
-</p>
 
 Para llevar a cabo de forma correcta la integración lo hacíamos mediante ramas. Podemos verlo de forma más clara en la Ilustración 5 con un ejemplo de nuestro subsistema. La rama principal era el “master” donde todo lo que había funcionaba y estaba correctamente integrado. Luego había otra rama de desarrollo llamada “dev” en la que se subían las funcionalidades de manera aislada y se realizaba la integración, con el objetivo de detectar fallos antes de llevarlo a master (Para llevar algo de la rama dev a la rama master se hacía mediante pull request, el cual era aceptado por un coordinador de subsistema, que normalmente era aquel que lo crea). A continuación teníamos una rama por cada subsistema, donde cada equipo trabaja de forma aislada y llevaba a cabo sus funcionalidades. Por último de forma opcional se podía crear una rama por funcionalidad para desarrollar ahí la funcionalidad concreta antes de llevarla a la del subsistema. 
 
-<p align="center">
+<div align="center">
   <img src="https://i.imgur.com/uzZSbvr.png">
-</p>
-
-<p align="center">
-  Ilustración 5: Modelo centralizado
-</p>
+  <h6>Ilustración 5: Ramas</h6>
+</div>
 
 ## 9. Gestión de la construcción e integración continua
 ### 9.1. Dependencias
 
-Para la construcción de dependencias de herramientas, cada subsistema que ha ido necesitando instalar nuevos paquetes o librerías lo ha escrito en el archivo “requirements.txt” para que los demás pudiéramos tener instalados dichos componentes también escribiendo:
+Para la construcción de dependencias de herramientas, cada subsistema que ha ido necesitando instalar nuevos paquetes o librerías lo ha escrito en el archivo _requirements.txt_ para que los demás pudiéramos tener instalados dichos componentes también escribiendo:
 
-`-pip -r requirements.txt`
+`pip -r requirements.txt`
 
-o para los que usan python3
+o para los que usan python3 junto a otras versiones
 
-`-pip3 -r requirements.txt`
+`pip3 -r requirements.txt`
 
 ### 9.2. Estructura de Integración
 
 El modelo de integración empleado ha sido “Sandwich” como se puede ver en la Ilustración x. Esto ha sido así debido a los diversos módulos que componían decide y a la necesidad de realizar cambios por todos los equipos. De esta forma se fueron integrando cambios según los distintos subsistemas querían, eso sí, siempre se informaba previamente a los demás coordinadores
 
-<p align="center">
-   <img width="560" height="200" src="https://i.imgur.com/hNZPxMZ.png">
-   <br>
-   Ilustración 7: Modelo de Integración
-</p>
+<div align="center">
+  <img width="560" height="200" src="https://i.imgur.com/hNZPxMZ.png">
+  <h6>Ilustración 7: Modelo de Integración</h6>
+</div>
 
 ### 9.3. Proceso
 
@@ -399,8 +389,10 @@ Para finalizar esta sección, comentar que aunque en un primer momento se habló
 
 ## 11. Mapa de herramientas
 
-   ![Mapa de herramientas](https://i.imgur.com/I52MvUA.png)
-
+<div align="center">
+  <img src="https://i.imgur.com/I52MvUA.png">
+  <h6>Ilustración 8: Mapa de herramientas</h6>
+</div>
 
 Las aplicaciones usadas para la gestión de la configuración han sido **Travis CI, git, GitHub y Heroku.**
 
