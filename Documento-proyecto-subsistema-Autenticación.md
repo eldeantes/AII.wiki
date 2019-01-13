@@ -225,7 +225,7 @@ Una vez pasamos de nota a issue vemos lo siguiente.
 
 Aquí debió aportarse información adicional si fue necesaria y en el apartado “Labels” se añadió cada una de las etiquetas para describir lo que hemos hablado anteriormente. Se pueden enumerar de la siguiente manera:
 
-#### 6.1.2 Categorías
+#### 6.1.2. Categorías
 
 Se emplean las que ya trae **GitHub**, estas son:
 
@@ -246,7 +246,7 @@ Además, se han añadido etiquetas para marcar qué subsistema está encargado d
 * postproc: subsistema de post-procesado de votos.
 * voting: subsistema de votación.
 
-#### 6.1.3 Prioridades
+#### 6.1.3. Prioridades
 
 Los tipos de prioridades que existen son los siguientes:
 * critical: máxima prioridad lo que requiere que se solucione de inmediato.
@@ -298,7 +298,8 @@ En cuanto a la gestión del código fuente la herramienta que hemos usado es **G
  
 Con respecto a cómo hacer commits, decidimos ponernos de acuerdo con el resto de subsistemas, con lo que establecimos un formato para realizar dichos commits:
 
-**Estructura de los commits:**
+### 8.1. Commits
+#### 8.1.1. Estructura
 
 Los commits deberán seguir el siguiente formato:
 
@@ -308,8 +309,7 @@ Los commits deberán seguir el siguiente formato:
 
 El título del commit no debe superar los 80 caracteres, si fuera necesario extenderse más se usaría el apartado destinado a añadir más información.
 
-
-**Tipos de commits:**
+#### 8.1.2. Tipos
 
 * _feat_ (nueva característica)
 
@@ -325,8 +325,12 @@ El título del commit no debe superar los 80 caracteres, si fuera necesario exte
 
 * _chore_ (No hay cambios en el código)
 
+#### 8.1.3. Frecuencia
+
 La frecuencia de los commits no seguía una regla concreta, si no que se dejaba a juicio de cada miembro, normalmente todos hacíamos commit cuando veiamos que teníamos algo funcionando, aunque luego tuviera que ser modificado en caso de errores. Aquí puede verse un ejemplo de
 [commit](https://github.com/EGCDecide/locaste/commit/53c31f208a6ed61792d871b2876492954418b5f1) el cual sigue el formato antes mencionado.
+
+### 8.2. Repositorio
 
 La forma de gestionar el repositorio de código era similar a un modelo centralizado en el que todos los miembros trabajaban contra un mismo repositorio central compartido.
 
