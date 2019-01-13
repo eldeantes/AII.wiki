@@ -20,11 +20,13 @@
 ## Índice
 1. [Resumen](#Resumen)
 1. [Introducción y contexto](#Introducción-y-contexto)
+1. [Descripción del sistema](#Descripción-del-sistema)
 1. [Planificación del proyecto](#Planificación-del-proyecto)
 1. [Entorno de desarrollo](#Entorno-de-desarrollo)
 1. [Gestión de incidencias](#Gestión-de-incidencias)
 1. [Gestión de la depuración](#Gestión-de-la-depuración)
 1. [Gestión del código fuente](#Gestión-del-código-fuente)
+1. [
 1. [Gestión de liberaciones, despliegue y entregas](#Gestión-de-liberaciones,-despliegue-y-entregas)
 1. [Mapa de herramientas](#Mapa-de-herramientas)
 1. [Ejercicio de propuesta de cambio](#Ejercicio-de-propuesta-de-cambio)
@@ -51,21 +53,82 @@ Existen varios **tipos** de voto electrónico:
 
 El voto público sería el más fácil de implementar, mientras que para el voto secreto sin cifrado y con cifrado debemos tener plena confianza en los administradores y en autoridades respectivamente.
 
-## 3. Planificación del proyecto
+## 3. Descripción del sistema
 
-Con respecto a la planificación del proyecto, cada uno de los miembros del equipo se ha encargado de realizar un incremento sobre el proyecto, por que la planificación se ha llevado a cabo teniendo en cuenta esto. Los incrementos llevados realizados por cada miembro del equipo son los siguientes(PONER INCREMENTOS LUIS). Los deadlines establecidos internamente en el equipo son los milestones que estaban establecidos.
+Decide es un **sistema de voto electrónico** educativo que implementa un sistema básico de votación electrónica con voto secreto y criptográficamente seguro punto a punto. Además, es un **sistema modular y extensible** basado en subsistemas (módulos).
 
-**Milestone 1 (Martes 27 de noviembre)**
+Este sistema de **software libre** (código en https://github.com/wadobo/decide) aporta una implementación de referencia y permite su extensión en cualquier tecnología cumpliendo una API web básica. 
 
-**Milestone 2 (Martes 18 de diciembre)**
+Decide consta de 8 **módulos independientes**, los cuales no dependen de un lenguaje de programación y están **conectados mediante APIs**. Gracias a esto podemos distribuir la carga en diferentes máquinas y se simplifica a la hora de abordar una tarea concreta.
 
-**Milestone 3 (Martes 15 de enero)**
+<p align="center">
+  <img src="https://i.imgur.com/pdr1tQ7.png">
+</p>
 
-Por esto para el primer milestone debíamos tener el sistema funcionando con el primer incremento que era el registro, aunque posteriormente fuera modificado. Para el segundo milestone avanzamos significativamente en los otros incrementos y mejoramos el primer milestone. Por último para el tercer milestone ya teníamos todos los incrementos finalizados y el sistema funcionando correctamente.
+<p align="center">
+Ilustración 1: Módulos de Decide
+</p>
 
-El reparto de tareas ha sido equitativo ya que cada uno de los miembros ha implementado su propio incremento. El progreso de cada uno de los miembros en su incremento se puede ver en el diario del grupo.
+Como podemos observar en la ilustración, decide se divide en 8 módulos conectados entre ellos más un módulo base que se encarga de las funcionalidades comunes.
 
-## 4. Entorno de desarrollo
+A continuación, describiremos la funcionalidad de cada uno de estos módulos.
+
+**1. Auth (autenticación)**
+
+Permite la autenticación de los votantes.
+
+**2. Census (censo)**
+
+Este módulo se encarga de guardar quién puede votar y quién ha votado.
+
+**3. Voting (votación)**
+
+En este módulo se definen las votaciones (preguntas, opciones, tipo de voto, etc).
+
+**4. Booth (cabina)**
+
+Booth se encarga de la cabina de votación en la que entrará el votante para emitir su voto.
+
+**5. Mixnet**
+
+Éste módulo se encarga de la parte criptográfica. La mixnet sería una red de ordenadores (1 a n), los cuales generan una clave compartida para cifrar votos, por lo que solo se podrán descifrar los votos, una vez todas se pongan de acuerdo. En el recuento, el votante se desliga del voto, ya que cada autoridad realiza un barajado y se lo pasa a la siguiente, anonimizando el voto.
+
+**6. Postproc (postproducción)**
+
+Realiza el postprocesado del voto, utilizando los resultados del recuento para generar un resultado coherente al tipo de votación.
+
+**7. Visualizer (visualización)**
+
+Visualizador de datos. Parte de frontend en la que mostramos de la forma más visual posible los resultados obtenidos.
+
+**8. Store**
+
+Se encarga de almacenar los votos cifrados.
+
+
+## 4. Planificación del proyecto
+
+Con respecto a la planificación del proyecto, se ha llevado a cabo teniendo en cuenta siempre que cada uno de los miembros del equipo tenía que encargarse de realizar un incremento. 
+Los incrementos realizados son los siguientes:
+
+* e 
+* e
+* e
+* e
+
+Los deadlines seguidos internamente en el equipo son los milestones establecidos por la asignatura:
+
+* **Milestone 1 (Martes 27 de noviembre)**
+
+* **Milestone 2 (Martes 18 de diciembre)**
+
+* **Milestone 3 (Martes 14 de enero)**
+
+Por esto para el primer milestone debíamos tener el sistema funcionando con el primer incremento que era el registro, aunque posteriormente fuera modificado. Para el segundo milestone avanzamos significativamente con las demás iteraciones funcionales y mejoramos el primer milestone. Por último para el tercer milestone ya teníamos todos los incrementos desarrollados y el sistema funcionando correctamente.
+
+El reparto de tareas en general ha sido equitativo, aunque haya tareas en las se ha tenido que invertir más tiempo que en otras. El progreso de cada uno de los miembros del equipo se puede ver en el [diario del grupo](https://docs.google.com/document/d/1up7I5AORVs8VUoP1gNShwFAV5BdGiEn1we7OuiAuet4/edit?usp=sharing).
+
+## 5. Entorno de desarrollo
 Durante el desarrollo del proyecto cada miembro ha usado uno de los dos siguientes IDE:
 
 * [Visual Studio Code](https://code.visualstudio.com/), el IDE gratuito de Microsoft. La versión usada por los integrantes ha sido la [1.30](https://code.visualstudio.com/updates/v1_30).
@@ -86,14 +149,14 @@ Durante el desarrollo del proyecto cada miembro ha usado uno de los dos siguient
 
 Al tratarse de una herramienta desarrollada por GitHub, Atom no necesita ningún paquete externo para integrarse con git.
 
-## 5. Gestión de incidencias(Calzado)
+## 6. Gestión de incidencias(Calzado)
 Para todo el proceso referidos a incidencias, ya sea desde el momento en el que se reporta hasta que se finaliza, la herramienta utilizada para ello ha sido GitHub. Ahora vamos a explicar todo el ciclo de vida que se llevó a cabo. 
 
 Decir previamente que toda la información que se compartió de cara a llevar a cabo una incidencia debió ser proporcionada en Inglés. Además, el proceso llevado a cabo ha sido el mismo para la gestión de incidencias internas y externas.
 
-### 5.1.  Reporte de la incidencia
+### 6.1.  Reporte de la incidencia
 
-Cuando sucede una incidencia, la persona que da el reporte tenía que dirigirse al siguiente enlace: https://github.com/EGC-Decide/locaste/projects/1. A continuación mostramos hacia donde nos redirige.
+Cuando sucede una incidencia, la persona que da el reporte tenía que dirigirse al siguiente enlace: [Tablero del proyecto](https://github.com/EGC-Decide/locaste/projects/1). A continuación, mostramos a donde nos lleva:
 
 ![Ilustración 2: Tablero de Notas](https://i.imgur.com/xXdJCu4.png)
 <p align="center">
@@ -102,7 +165,7 @@ Cuando sucede una incidencia, la persona que da el reporte tenía que dirigirse 
 
 Aquí podemos observar primero, todo el conjunto de notas referidas a issues que ha llevado a cabo el proyecto. Como segundo, podemos ver los diferentes estados por los que pasó una Issue, el cual se representan en GitHub como tableros. Enumerados serían:
 
-#### 5.1.1. Estados Issue
+#### 6.1.1. Estados Issue
 
 1. To do: La incidencia ha sido creada por la persona que ha encontrado o un problema en el proyecto o una necesidad.
 2. WIP (Work In Progress): Una vez el coordinador del subsistema correspondiente la ha aceptado, la persona encargada a ello empieza a trabajar en el plazo previamente descrito en el estado 1.
@@ -130,7 +193,7 @@ Una vez pasamos de nota a issue vemos lo siguiente.
 
 Aquí debió aportarse información adicional si fue necesaria y en el apartado “Labels” se añadió cada una de las etiquetas para describir lo que hemos hablado anteriormente. Se pueden enumerar de la siguiente manera:
 
-#### 5.1.2 Categorías
+#### 6.1.2 Categorías
 
 Se emplean las que ya trae GitHub, estas son:
 
@@ -147,35 +210,35 @@ Además, se han añadido etiquetas para marcar qué subsistema está encargado d
 * auth: subsistema de autenticación.
 * cabin: subsistema de cabina de votación.
 * census: subsistema de censo.
-display: subsistema de visualización.
-postproc: subsistema de post-procesado de votos.
-voting: subsistema de votación.
+* display: subsistema de visualización.
+* postproc: subsistema de post-procesado de votos.
+* voting: subsistema de votación.
 
-#### 5.1.3 Prioridades
+#### 6.1.3 Prioridades
 
 Los tipos de prioridades que existen son los siguientes:
-critical: máxima prioridad lo que requiere que se solucione de inmediato.
+* critical: máxima prioridad lo que requiere que se solucione de inmediato.
 * high: requiere que se solucione en el periodo de tiempo de uno a tres días.
 neutral: requiere que se solucione en un periodo de tiempo de tres a siete días.
 * low: no se requiere un tiempo de solución específico y es posible ni siquiera solucionarlo.
 
-Luego en el apartado “Assignees” se definía al dueño y al encargado de la incidencia.
+Luego en el apartado “Assignees” se definía el dueño y el encargado de la incidencia.
 
-### 5.2.  Incidencia en desarrollo 
+### 6.2.  Incidencia en desarrollo 
 Una persona que quiso llevar a cabo la solución de la incidencia tenía que informar a su coordinador para poder realizarlo y este ponerse en contacto con los demás jefes para que pudieran estar al tanto de la situación de esta. Una vez se aceptó la nota (guardada en la web de la ilustración x) debía moverse al siguiente estado: WIP definido anteriormente en el paso 1.
 
 Durante el desarrollo de una incidencia se llevaron a cabo procesos de “gestión del código fuente”, más información en el apartado con el título.
 
-### 5.3. Revisión de la incidencia
+### 6.3. Revisión de la incidencia
 
 Una vez el encargado de la incidencia consideraba solucionado el problema, informaba nuevamente al coordinador de su subsistema y la nota pasaba a la tabla de “In review”. Entonces, coordinador comenzaba con las labores de revisión en las cuales, probaba el trabajo realizado y hacía una serie de pruebas para validar que se cumplía con lo requerido e incluso se comunicaba con el dueño de la incidencia para validar el criterio de aceptación que se exigía. 
 
 
-### 5.4. Revisión de la incidencia
+### 6.4. Revisión de la incidencia
 
 Cuando se tiene plena garantía de que el trabajo está bien hecho, se llevaban a cabo procesos de “Integración Continua” (Ver el apartado con este título) y el coordinador del subsistema al que se refería la incidencia la cerraba y la nota pasaba al estado “Done” (Ver el tablero en la ilustración x).
 
-## 6. Gestión de depuración
+## 7. Gestión de depuración
 Para la gestión de la depuración de código, hemos seguido el siguiente procedimiento:
 
 Cuando un usuario encuentra un bug en el sistema que quiera notificar, crea la Issue con los siguientes datos:
@@ -197,7 +260,7 @@ Además, la issue tendrá que tener la etiqueta asignada de bug, la etiqueta del
 A partir de ese momento, la gestión de la issue se realiza según lo expuesto en el apartado anterior.
 Podemos ver un ejemplo de gestión de depuración en la issue [#77](https://github.com/EGC-Decide/locaste/issues/77).
 
-## 7. Gestión del código fuente
+## 8. Gestión del código fuente
 
 En cuanto a la gestión del código fuente la herramienta que hemos usado es Git como repositorio.
  
@@ -230,9 +293,8 @@ El título del commit no debe superar los 80 caracteres, si fuera necesario exte
 
 * _chore_ (No hay cambios en el código)
 
-
-
-La frecuencia de los commits no seguía una regla concreta, si no que se dejaba a juicio de cada miembro, normalmente todos hacíamos commit cuando veiamos que teníamos algo funcionando, aunque luego tuviera que ser modificado en caso de errores. Aquí puede verse un ejemplo de commit el cual sigue el formato antes mencionado ver.
+La frecuencia de los commits no seguía una regla concreta, si no que se dejaba a juicio de cada miembro, normalmente todos hacíamos commit cuando veiamos que teníamos algo funcionando, aunque luego tuviera que ser modificado en caso de errores. Aquí puede verse un ejemplo de
+[commit](https://github.com/EGCDecide/locaste/commit/53c31f208a6ed61792d871b2876492954418b5f1) el cual sigue el formato antes mencionado.
 
 La forma de gestionar el repositorio de código era similar a un modelo centralizado en el que todos los miembros trabajaban contra un mismo repositorio central compartido.
 
@@ -254,9 +316,33 @@ Para llevar a cabo de forma correcta la integración lo hacíamos mediante ramas
   Ilustración 5: Modelo centralizado
 </p>
 
+## 9. Gestión de la construcción e integración continua
+### 9.1. Dependencias
+
+Para la construcción de dependencias de herramientas, cada subsistema que ha ido necesitando instalar nuevos paquetes o librerías lo ha escrito en el archivo “requirements.txt” para que los demás pudiéramos tener instalados dichos componentes también escribiendo:
+
+`-pip -r requirements.txt`
+
+o para los que usan python3
+
+`-pip3 -r requirements.txt`
+
+### 9.2. Estructura de Integración
+
+El modelo de integración empleado ha sido “Sandwich” como se puede ver en la Ilustración x. Esto ha sido así debido a los diversos módulos que componían decide y a la necesidad de realizar cambios por todos los equipos. De esta forma se fueron integrando cambios según los distintos subsistemas querían, eso sí, siempre se informaba previamente a los demás coordinadores
+
+<p align="center">
+   <img width="560" height="200" src="https://i.imgur.com/hNZPxMZ.png">
+   <br>
+   Ilustración 7: Modelo de Integración
+</p>
+
+### 9.3. Proceso
+
+Tras realizar una subida a alguna de las ramas principales de cada subsistema (aunque podía usarse en otra rama si se consideraba necesario), se usaba la herramienta Travis CI para realizar las pruebas del proyecto, en caso de que los test no dieran un resultado positivo, no se debía realizar ningún merge con la rama master hasta que el error estuviera solucionado. Tras la ejecución de los test, independientemente del resultado se notifica mediante correo electrónico a cada miembro el resultado. 
 
 
-## 8. Gestión de liberaciones, despliegue y entregas
+## 10. Gestión de liberaciones, despliegue y entregas
 
 A continuación se explicará cómo se han llevado a cabo las liberaciones, el proceso de despliegue y la entrega del proyecto:
 
@@ -310,7 +396,7 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 
 Para finalizar esta sección, comentar que aunque en un primer momento se habló de realizar más liberaciones, al final solo se ha hecho una y se deberían haber hecho más habitualmente, ya que estas no suponen un problema a la hora de desarrollar el proyecto.
 
-## 9. Mapa de herramientas
+## 11. Mapa de herramientas
 
    ![Mapa de herramientas](https://i.imgur.com/I52MvUA.png)
 
@@ -323,7 +409,7 @@ Con cada push de **git **al repositorio remoto, se ha usado **Travis CI** para c
 
 Finalmente, el código de la versión final de la aplicación se ha desplegado en la nube mediante **Heroku**. Se puede acceder a la aplicación mediante [este enlace](http://locaste-decide.herokuapp.com/).
 
-## 10. Ejercicio de propuesta de cambio
+## 12. Ejercicio de propuesta de cambio
 
 A continuación se explicará paso por paso como se llevó a cabo un incremento, en concreto el de añadir la opción para poder registrarte en la aplicación. En el sistema base de Decide solo el administrador puede crear nuevos usuarios que pudieran votar. Por ello, se pedía que una persona pudiera registrarse por sí sola sin la necesidad del administrador.
 
@@ -370,7 +456,7 @@ En el caso de usar una herramienta de integración continua, como TravisCI, al h
 
 Para finalizar, una vez que el código esté en master, la issue se dará por cerrada automáticamente si se ha hecho lo necesario para ello en el commit o la cerraríamos manualmente para evitar confusiones.
 
-## 11. Conclusiones y trabajo futuro
+## 13. Conclusiones y trabajo futuro
 
 En general y gracias también al trabajo realizado por los demás subsistemas de Locaste, hemos mejorado bastante el sistema base de Decide. Comentar también que el no tener equipos dedicados al desarrollo de la mixnet o al subsistema de store ha hecho que los demás equipos tengamos que haberle dedicado algo de tiempo también a estos módulos.
  
