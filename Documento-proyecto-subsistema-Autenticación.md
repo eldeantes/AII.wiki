@@ -119,8 +119,10 @@ Los cambios desarrollados por nuestro subsistema son los siguientes:
 
 ## 4. Planificación del proyecto
 
-Con respecto a la planificación del proyecto, se ha llevado a cabo teniendo en cuenta siempre que cada uno de los miembros del equipo tenía que encargarse de realizar un incremento. 
-Los incrementos realizados por cada miembro son :
+Con respecto a la planificación del proyecto, se ha llevado a cabo teniendo en cuenta siempre que cada uno de los miembros del equipo tenía que encargarse de realizar un incremento.
+
+### 4.1. Incrementos
+Los incrementos desarrollados por cada miembro son:
 
 * Cambio de la API de autenticación - [Rus Pegalajar, Luis](https://github.com/iNSDX)
 * Funcionalidad de registro de usuarios - [Rus Pegalajar, Luis](https://github.com/iNSDX)
@@ -138,11 +140,11 @@ Los incrementos realizados por cada miembro son :
   * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
   * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
   * [Rus Pegalajar, Luis](https://github.com/iNSDX)
-* Añadir nuevos templates para las páginas de autenticación y que partan de un template base - 
-[Borge Sánchez, Santiago](https://github.com/santiborge97)
+* Añadir nuevos templates para las páginas de autenticación y que partan de un template base - [Borge Sánchez, Santiago](https://github.com/santiborge97)
 * Añadir CSS a las páginas del módulo de autenticación - [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
 * Añadido menú de navegación para la aplicación - [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
 
+### 4.2. Milestones
 Los deadlines seguidos internamente en el equipo son los milestones establecidos por la asignatura:
 
 * **Milestone 1** (Martes 27 de noviembre)
@@ -370,55 +372,63 @@ Tras realizar una subida a alguna de las ramas principales de cada subsistema (a
 
 ## 10. Gestión de liberaciones, despliegue y entregas
 
-A continuación se explicará cómo se han llevado a cabo las liberaciones, el proceso de despliegue y la entrega del proyecto:
+A continuación se explicará cómo se han llevado a cabo las liberaciones, el proceso de despliegue y la entrega del proyecto.
 
-* En cuanto a las liberaciones, siempre irán relacionadas a una tag. Las tags hacen referencia a las distintas versiones 
-  del proyecto y están enlazadas con commits.
-  Para más información acerca de cómo administrar las liberaciones en **Github** 
-  [ver](https://help.github.com/articles/creating-releases/).  
-  Se puede ver un ejemplo de liberación en LINK. (VERIFICAR)
-  * La licencia elegida para el proyecto Decide-Locaste es una licencia de tipo copyleft, en concreto la 
-    [AGPL 3.0](https://www.gnu.org/licenses/agpl-3.0.en.html). Esta licencia entre otras cosas especifica que el trabajo 
-    desarrollado a partir de código que esté bajo ella debe seguir teniendo la misma licencia. Por lo tanto, no podemos 
-    cambiarla ya que el proyecto parte de un fork de Decide que 
-    cuenta con una licencia de este tipo.
+### 10.1. Liberaciones
 
-* Sobre la política de nombrado e identificación que hemos seguido para las versiones de los entregables, el patrón 
-  utilizado es del tipo X.Y.Z. Donde:
-  * X: representa un cambio sustancial en funcionalidad.
-  * Y: representa un cambio menor en funcionalidad.
-  * Z: no representa un cambio en funcionalidad, pero si la solución de bugs o cambios menores en el proyecto.
+En cuanto a las liberaciones, siempre irán relacionadas a una tag. Las tags hacen referencia a las distintas versiones 
+del proyecto y están enlazadas con commits. Para más información acerca de cómo administrar las liberaciones en **Github** 
+[ver](https://help.github.com/articles/creating-releases/).  
+Se puede ver un ejemplo de liberación en LINK. (VERIFICAR)
 
-* El proceso seguido para el despliegue automático de la aplicación se iniciará una vez haya pasado correctamente las 
-  pruebas de integración continua. Para que este proceso forme parte de las fases de integración continua, hay que seguir 
-  una serie de pasos:  
-  1. Crear una nueva app en **Heroku**, configurar el Procfile y realizar los cambios necesarios al archivo _settings.py_.
-     [Más información.](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_(Heroku))
-  2. Añadir la información necesaria al archivo _.travis.yml_ para la creación de un nuevo trabajo asociado a la 
-     plataforma de despliegue, en este caso **Heroku**. Este nuevo trabajo se deberá ejecutar una vez los tests de la 
-     aplicación hayan pasado correctamente. En el trabajo se deberá indicar entre otras cosas la api_key de **Heroku**, la 
-     cual podemos obtener estando logeados en la cuenta de **Heroku** con la que hemos creado la app en el primer paso, 
-     estando en la carpeta del repositorio de **Github** y utilizando el comando `travis encrypt $(heroku auth:token)`  
+#### 10.1.1. Licencia
 
-  También habría que configurar varias opciones en la web de **Heroku**, un tutorial útil para entender estos pasos puede 
-  ser [este](https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f). Una vez 
-  configurado todo lo necesario, al realizar un push a la rama master veremos como pasa automáticamente por las diferentes 
-  fases hasta desplegarse.  
-  (PONER FOTOS EVIDENCIA TRAVIS CON HEROKU)  
-  En el caso de querer crear un super usuario de Django, estando logeados en la cuenta propietaria de la app se utilizaría 
-  el comando `heroku run -a appname 'cd decide && python manage.py createsuperuser'`
+La licencia elegida para el proyecto Decide-Locaste es una licencia de tipo copyleft, en concreto la 
+[AGPL 3.0](https://www.gnu.org/licenses/agpl-3.0.en.html). Esta licencia entre otras cosas especifica que el trabajo 
+desarrollado a partir de código que esté bajo ella debe seguir teniendo la misma licencia. Por lo tanto, no podemos 
+cambiarla ya que el proyecto parte de un fork de Decide que cuenta con una licencia de este tipo.
 
-* Para la entrega del proyecto, cada equipo de Decide-Locaste rellenará un formulario de Microsoft Office con la 
-  información correspondiente sobre:
-  * Nombre del proyecto
-  * Usuarios de git de los miembros del equipo utilizados para hacer los commits
-  * Incrementos realizados por cada miembro.
-  * URL del trabajo en Opera
-  * Tutor
-  * Subsistemas con los que se ha integrado
-  * URL del repositorio del código del proyecto
-  * URL del diario del grupo
-  * URL de la documentación del proyecto (este documento)
+#### 10.1.2. Política de nombrado
+
+Sobre la política de nombrado e identificación que hemos seguido para las versiones de los entregables, el patrón 
+utilizado es del tipo X.Y.Z. Donde:
+* X: representa un cambio sustancial en funcionalidad.
+* Y: representa un cambio menor en funcionalidad.
+* Z: no representa un cambio en funcionalidad, pero si la solución de bugs o cambios menores en el proyecto.
+
+### 10.2. Despliegue
+
+El proceso seguido para el despliegue automático de la aplicación se iniciará una vez haya pasado correctamente las 
+pruebas de integración continua. Para que este proceso forme parte de las fases de integración continua, hay que seguir 
+una serie de pasos:  
+1. Crear una nueva app en **Heroku**, configurar el Procfile y realizar los cambios necesarios al archivo _settings.py_.
+   [Más información.](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_(Heroku))
+2. Añadir la información necesaria al archivo _.travis.yml_ para la creación de un nuevo trabajo asociado a la 
+   plataforma de despliegue, en este caso **Heroku**. Este nuevo trabajo se deberá ejecutar una vez los tests de la 
+   aplicación hayan pasado correctamente. En el trabajo se deberá indicar entre otras cosas la api_key de **Heroku**, la 
+   cual podemos obtener estando logeados en la cuenta de **Heroku** con la que hemos creado la app en el primer paso, 
+   estando en la carpeta del repositorio de **Github** y utilizando el comando `travis encrypt $(heroku auth:token)`  
+
+También habría que configurar varias opciones en la web de **Heroku**, un tutorial útil para entender estos pasos puede 
+ser [este](https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f). Una vez 
+configurado todo lo necesario, al realizar un push a la rama master veremos como pasa automáticamente por las diferentes 
+fases hasta desplegarse.  
+(PONER FOTOS EVIDENCIA TRAVIS CON HEROKU)  
+En el caso de querer crear un super usuario de Django, estando logeados en la cuenta propietaria de la app se utilizaría 
+el comando `heroku run -a appname 'cd decide && python manage.py createsuperuser'`
+
+### 10.3. Entrega 
+
+Para la entrega del proyecto, cada equipo de Decide-Locaste rellenará un formulario de Microsoft Office con la información correspondiente sobre:
+* Nombre del proyecto
+* Usuarios de git de los miembros del equipo utilizados para hacer los commits
+* Incrementos realizados por cada miembro.
+* URL del trabajo en Opera
+* Tutor
+* Subsistemas con los que se ha integrado
+* URL del repositorio del código del proyecto
+* URL del diario del grupo
+* URL de la documentación del proyecto (este documento)
 
 Para finalizar esta sección, comentar que aunque en un primer momento se habló de realizar más liberaciones, al final se decidió hacer solo una aunque estas no suponen un problema a la hora de desarrollar el proyecto.
 
@@ -443,7 +453,7 @@ Finalmente, el código de la versión final de la aplicación se ha desplegado e
 A continuación se explicará paso por paso como se llevó a cabo un incremento, en concreto el de añadir la opción para poder registrarte en la aplicación. En el sistema base de Decide solo el administrador puede crear nuevos usuarios que pudieran votar. Por ello, se pedía que una persona pudiera registrarse por sí sola sin la necesidad del administrador.
 
 En nuestro caso como también queríamos incluir en un futuro el inicio de sesión con redes sociales, decidimos cambiar la API de autenticación ya que la que viene de base no lo permite.  
-Creamos la issue, le asociamos las etiquetas correspondientes y la incluímos en el proyecto. En los commits relacionados con esta issue, la referenciaremos (e.g. #2). La ponemos en WIP ya que vamos a empezar a trabajar sobre ella.  
+Creamos la issue, le asociamos las etiquetas correspondientes y la incluímos en el proyecto. En los commits relacionados con esta issue, la referenciaremos (e.g. [#2](https://github.com/EGC-Decide/locaste/issues/2)). La ponemos en WIP ya que vamos a empezar a trabajar sobre ella.  
 Con la rama authentication creada en el repositorio local y remoto, lo primero que debemos de hacer es `git checkout authentication`, para que los cambios se realicen sobre esa rama.  
 Después, usando la consola, instalamos los paquetes [django-rest-auth](https://django-rest-auth.readthedocs.io/en/latest/) y [django-allauth](https://django-allauth.readthedocs.io/en/latest/) mediante los comandos  
 `pip install django-rest-auth` y `pip install django-allauth`.
