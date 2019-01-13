@@ -131,24 +131,24 @@ Durante el desarrollo del proyecto cada miembro ha usado uno de los dos siguient
 * [Visual Studio Code](https://code.visualstudio.com/), el IDE gratuito de Microsoft. La versión usada por los integrantes ha sido la [1.30](https://code.visualstudio.com/updates/v1_30).
 
   Para instalarlo, basta con seguir los pasos indicados en el ejecutable que se puede descargar en la web. 
-  Además de usarlo para programar en python, también se ha hecho uso de la integración del IDE con git para agilizar los 
-  procesos de gestión de código.
+  Además de usarlo para programar en python, también se ha hecho uso de la integración del IDE con **git** para agilizar 
+  los procesos de gestión de código.
 
 
 * [Atom](https://atom.io/)(versión 1.34.0). Por sí solo, Atom no es un entorno de desarrollo. Para convertirlo en uno, se han añadido los paquetes indicados en [Atom IDE](https://ide.atom.io/).
 
-  Una vez que se descargue y se instale Atom, tendremos que añadir los paquetes indicados en el enlace anterior para 
+  Una vez que se descargue y se instale **Atom**, tendremos que añadir los paquetes indicados en el enlace anterior para 
   convertirlo en un entorno de desarrollo.
   Para ello, seleccionamos la opción “Install Package” en la pestaña de bienvenida. En la nueva ventana, deberemos 
   introducir el nombre de los paquetes a instalar:
     1. Paquete atom-ide-gui (versión 0.13)
     2. Paquete ide-python (versión 1.2.0)
 
-Al tratarse de una herramienta desarrollada por GitHub, Atom no necesita ningún paquete externo para integrarse con git.
+Al tratarse de una herramienta desarrollada por **GitHub**, **Atom** no necesita ningún paquete externo para integrarse con **git**.
 
 ## 6. Gestión de incidencias
 
-Para todo el proceso referidos a incidencias, ya sea desde el momento en el que se reporta hasta que se finaliza, la herramienta utilizada para ello ha sido GitHub. Ahora vamos a explicar todo el ciclo de vida que se llevó a cabo. 
+Para todo el proceso referidos a incidencias, ya sea desde el momento en el que se reporta hasta que se finaliza, la herramienta utilizada para ello ha sido **GitHub**. Ahora vamos a explicar todo el ciclo de vida que se llevó a cabo. 
 
 Decir previamente que toda la información que se compartió de cara a llevar a cabo una incidencia debió ser proporcionada en Inglés. Además, el proceso llevado a cabo ha sido el mismo para la gestión de incidencias internas y externas.
 
@@ -162,7 +162,7 @@ Cuando sucede una incidencia, la persona que da el reporte tenía que dirigirse 
   <br>
 </div>
 
-Aquí podemos observar primero, todo el conjunto de notas referidas a issues que ha llevado a cabo el proyecto. Como segundo, podemos ver los diferentes estados por los que pasó una Issue, el cual se representan en GitHub como tableros. Enumerados serían:
+Aquí podemos observar primero, todo el conjunto de notas referidas a issues que ha llevado a cabo el proyecto. Como segundo, podemos ver los diferentes estados por los que pasó una Issue, el cual se representan en **GitHub** como tableros. Enumerados serían:
 
 #### 6.1.1. Estados Issue
 
@@ -195,7 +195,7 @@ Aquí debió aportarse información adicional si fue necesaria y en el apartado 
 
 #### 6.1.2 Categorías
 
-Se emplean las que ya trae GitHub, estas son:
+Se emplean las que ya trae **GitHub**, estas son:
 
 * bug: La incidencia describe un fallo de programación en el software.
 * duplicate: Ya existe otra incidencia que describe los mismo que ésta.
@@ -241,7 +241,7 @@ Cuando se tiene plena garantía de que el trabajo está bien hecho, se llevaban 
 ## 7. Gestión de la depuración
 Para la gestión de la depuración de código, hemos seguido el siguiente procedimiento:
 
-Cuando un usuario encuentra un bug en el sistema que quiera notificar, crea la Issue con los siguientes datos:
+Cuando un usuario encuentra un bug en el sistema que quiera notificar, crea la issue con los siguientes datos:
 
 **Fecha de inicio**: dd/mm/YYYY
 
@@ -262,7 +262,7 @@ Podemos ver un ejemplo de gestión de depuración en la issue [#77](https://gith
 
 ## 8. Gestión del código fuente
 
-En cuanto a la gestión del código fuente la herramienta que hemos usado es Git con la plataforma Github para alojar el repositorio.
+En cuanto a la gestión del código fuente la herramienta que hemos usado es **Git** con la plataforma **Github** para alojar el repositorio.
  
 Con respecto a cómo hacer commits, decidimos ponernos de acuerdo con el resto de subsistemas, con lo que establecimos un formato para realizar dichos commits:
 
@@ -299,15 +299,15 @@ La frecuencia de los commits no seguía una regla concreta, si no que se dejaba 
 La forma de gestionar el repositorio de código era similar a un modelo centralizado en el que todos los miembros trabajaban contra un mismo repositorio central compartido.
 
 <div align="center">
-  <img src="https://i.imgur.com/zfR9bgQ.png">
+  <img height="300" src="https://i.imgur.com/zfR9bgQ.png">
   <h6>Ilustración 5: Modelo centralizado</h6>
   <br>
 </div>
 
-Para llevar a cabo de forma correcta la integración lo hacíamos mediante ramas. Podemos verlo de forma más clara en la Ilustración 5 con un ejemplo de nuestro subsistema. La rama principal era el “master” donde todo lo que había funcionaba y estaba correctamente integrado. Luego había otra rama de desarrollo llamada “dev” en la que se subían las funcionalidades de manera aislada y se realizaba la integración, con el objetivo de detectar fallos antes de llevarlo a master (Para llevar algo de la rama dev a la rama master se hacía mediante pull request, el cual era aceptado por un coordinador de subsistema, que normalmente era aquel que lo crea). A continuación teníamos una rama por cada subsistema, donde cada equipo trabaja de forma aislada y llevaba a cabo sus funcionalidades. Por último de forma opcional se podía crear una rama por funcionalidad para desarrollar ahí la funcionalidad concreta antes de llevarla a la del subsistema. 
+Para llevar a cabo de forma correcta la integración lo hacíamos mediante ramas. Podemos verlo de forma más clara en la _Ilustración 6_ con un ejemplo de nuestro subsistema. La rama principal era el “master” donde todo lo que había funcionaba y estaba correctamente integrado. Luego había otra rama de desarrollo llamada “dev” en la que se subían las funcionalidades de manera aislada y se realizaba la integración, con el objetivo de detectar fallos antes de llevarlo a master (Para llevar algo de la rama dev a la rama master se hacía mediante **Pull request**, el cual era aceptado por un coordinador de subsistema, que normalmente era aquel que lo crea). A continuación teníamos una rama por cada subsistema, donde cada equipo trabaja de forma aislada y llevaba a cabo sus funcionalidades. Por último de forma opcional se podía crear una rama por funcionalidad para desarrollar ahí la funcionalidad concreta antes de llevarla a la del subsistema. 
 
 <div align="center">
-  <img src="https://i.imgur.com/uzZSbvr.png">
+  <img height="300" src="https://i.imgur.com/uzZSbvr.png">
   <h6>Ilustración 6: Ramas</h6>
   <br>
 </div>
@@ -335,7 +335,7 @@ El modelo de integración empleado ha sido “Sandwich” como se puede ver en l
 
 ### 9.3. Proceso
 
-Tras realizar una subida a alguna de las ramas principales de cada subsistema (aunque podía usarse en otra rama si se consideraba necesario), se usaba la herramienta Travis CI para realizar las pruebas del proyecto, en caso de que los test no dieran un resultado positivo, no se debía realizar ningún merge con la rama master hasta que el error estuviera solucionado. Tras la ejecución de los test, independientemente del resultado se notifica mediante correo electrónico a cada miembro el resultado. 
+Tras realizar una subida a alguna de las ramas principales de cada subsistema (aunque podía usarse en otra rama si se consideraba necesario), se usaba la herramienta **Travis CI** para realizar las pruebas del proyecto, en caso de que los test no dieran un resultado positivo, no se debía realizar ningún merge con la rama master hasta que el error estuviera solucionado. Tras la ejecución de los test, independientemente del resultado se notifica mediante correo electrónico a cada miembro el resultado. 
 
 
 ## 10. Gestión de liberaciones, despliegue y entregas
@@ -344,7 +344,7 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 
 * En cuanto a las liberaciones, siempre irán relacionadas a una tag. Las tags hacen referencia a las distintas versiones 
   del proyecto y están enlazadas con commits.
-  Para más información acerca de cómo administrar las liberaciones en Github 
+  Para más información acerca de cómo administrar las liberaciones en **Github** 
   [ver](https://help.github.com/articles/creating-releases/).  
   Se puede ver un ejemplo de liberación en LINK. (VERIFICAR)
   * La licencia elegida para el proyecto Decide-Locaste es una licencia de tipo copyleft, en concreto la 
@@ -362,16 +362,16 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
 * El proceso seguido para el despliegue automático de la aplicación se iniciará una vez haya pasado correctamente las 
   pruebas de integración continua. Para que este proceso forme parte de las fases de integración continua, hay que seguir 
   una serie de pasos:  
-  1. Crear una nueva app en Heroku, configurar el Procfile y realizar los cambios necesarios al archivo _settings.py_.
+  1. Crear una nueva app en **Heroku**, configurar el Procfile y realizar los cambios necesarios al archivo _settings.py_.
      [Más información.](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_(Heroku))
   2. Añadir la información necesaria al archivo _.travis.yml_ para la creación de un nuevo trabajo asociado a la 
-     plataforma de despliegue, en este caso Heroku. Este nuevo trabajo se deberá ejecutar una vez los tests de la 
-     aplicación hayan pasado correctamente. En el trabajo se deberá indicar entre otras cosas la api_key de Heroku, la 
-     cual podemos obtener estando logeados en la cuenta de Heroku con la que hemos creado la app en el primer paso, 
-     estando en la carpeta del repositorio de Github y utilizando el comando `travis encrypt $(heroku auth:token)`  
+     plataforma de despliegue, en este caso **Heroku**. Este nuevo trabajo se deberá ejecutar una vez los tests de la 
+     aplicación hayan pasado correctamente. En el trabajo se deberá indicar entre otras cosas la api_key de **Heroku**, la 
+     cual podemos obtener estando logeados en la cuenta de **Heroku** con la que hemos creado la app en el primer paso, 
+     estando en la carpeta del repositorio de **Github** y utilizando el comando `travis encrypt $(heroku auth:token)`  
 
-  También habría que configurar varias opciones en la web de Heroku, un tutorial útil para entender estos pasos puede ser 
-  [este](https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f). Una vez 
+  También habría que configurar varias opciones en la web de **Heroku**, un tutorial útil para entender estos pasos puede 
+  ser [este](https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f). Una vez 
   configurado todo lo necesario, al realizar un push a la rama master veremos como pasa automáticamente por las diferentes 
   fases hasta desplegarse.  
   (PONER FOTOS EVIDENCIA TRAVIS CON HEROKU)  
@@ -390,7 +390,7 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
   * URL del diario del grupo
   * URL de la documentación del proyecto (este documento)
 
-Para finalizar esta sección, comentar que aunque en un primer momento se habló de realizar más liberaciones, al final solo se ha hecho una y se deberían haber hecho más habitualmente, ya que estas no suponen un problema a la hora de desarrollar el proyecto.
+Para finalizar esta sección, comentar que aunque en un primer momento se habló de realizar más liberaciones, al final se decidió hacer solo una aunque estas no suponen un problema a la hora de desarrollar el proyecto.
 
 ## 11. Mapa de herramientas
 
@@ -402,9 +402,9 @@ Para finalizar esta sección, comentar que aunque en un primer momento se habló
 
 Las aplicaciones usadas para la gestión de la configuración han sido **Travis CI, git, GitHub y Heroku.**
 
-Mediante el repositorio **git **proporcionado por **GitHub**, el equipo ha gestionado el código de la aplicación y sus incrementos. Mediante la relación entre **git **y **GitHub**, se han podido realizar mejoras, crear y cerrar issues, asignar tareas o identificar y arreglar bugs.
+Mediante el repositorio **git** proporcionado por **GitHub**, el equipo ha gestionado el código de la aplicación y sus incrementos. Mediante la relación entre **git** y **GitHub**, se han podido realizar mejoras, crear y cerrar issues, asignar tareas o identificar y arreglar bugs.
 
-Con cada push de **git **al repositorio remoto, se ha usado **Travis CI** para crear la build de la versión y ejecutar automáticamente los tests. En **GitHub **se ha podido acceder al resultado de dichos tests, así como ver los resultados de cada commit que se hizo.
+Con cada push de **git** al repositorio remoto, se ha usado **Travis CI** para crear la build de la versión y ejecutar automáticamente los tests. En **GitHub** se ha podido acceder al resultado de dichos tests, así como ver los resultados de cada commit que se hizo.
 
 Finalmente, el código de la versión final de la aplicación se ha desplegado en la nube mediante **Heroku**. Se puede acceder a la aplicación mediante [este enlace](http://locaste-decide.herokuapp.com/).
 
@@ -416,7 +416,8 @@ En nuestro caso como también queríamos incluir en un futuro el inicio de sesi�
 Creamos la issue, le asociamos las etiquetas correspondientes y la incluímos en el proyecto. En los commits relacionados con esta issue, la referenciaremos p. ej. #2. La ponemos en WIP ya que vamos a empezar a trabajar sobre ella.  
 Con la rama authentication creada en el repositorio local y remoto, lo primero que debemos de hacer es `git checkout authentication`, para que los cambios se realicen sobre esa rama.  
 Después, usando la consola, instalamos los paquetes [django-rest-auth](https://django-rest-auth.readthedocs.io/en/latest/) y [django-allauth](https://django-allauth.readthedocs.io/en/latest/) mediante los comandos  
-`pip install django-rest-auth` y `pip install django-allauth`.  
+`pip install django-rest-auth` y `pip install django-allauth`.
+  
 También deberemos de incluir estos dos paquetes en el _requirements.txt_ para que a las demás personas también se les instalen al introducir el comando `pip install -r requirements.txt`.
 
 Añadimos `rest-auth, django.contrib.sites, allauth, allauth.account` y `rest_auth.registration` a la lista de `INSTALLED_APPS` y `SITE_ID = 1` en el archivo _settings.py_ de Django.  
@@ -435,7 +436,7 @@ INSTALLED_APPS = [
 SITE_ID = 1
 ```
 
-En el archivo _urls.py_ de authentication metemos dos nuevas URL `path('signup/',include('rest_auth.registration.urls'))` que apunta a la API a la que se le enviarán los datos en JSON y `path('sign-up/', SignupView.as_view(), name="signUp")` a la que asociaremos un 
+En el archivo _urls.py_ de authentication metemos dos nuevas URLs `path('signup/',include('rest_auth.registration.urls'))` que apunta a la API a la que se le enviarán los datos en JSON y `path('sign-up/', SignupView.as_view(), name="signUp")` a la que asociaremos un 
 [html](https://github.com/EGC-Decide/locaste/blob/master/decide/authentication/templates/signup.html) en el que se creará:
 * Un formulario para que el usuario introduzca los datos necesarios para registrarse
 * Métodos en JavaScript para mandar y recibir información sobre el usuario.
@@ -449,9 +450,9 @@ git commit -m “-Este mensaje dependerá del formato de los commits acordado-�
 git push
 ```  
 
-Con esto, y si no hay que resolver conflictos, tendríamos la función de registro en el repositorio remoto para que los demás utilicen nuestro código. Ahora nos pasariamos a la rama dev mediante el comando `git checkout dev` , actualizamos la rama en local con `git pull` y hacemos `git merge authentication` para integrar los cambios realizados anteriormente con la rama dev. Haríamos `git push` para subir los cambios en este caso a la rama dev. Por último, el coordinador de alguno de los subsistemas deberá hacer y aceptar un Pull Request de dev a master para integrar los cambios realizados en dev con la rama master.
+Con esto, y si no hay que resolver conflictos, tendríamos la función de registro en el repositorio remoto para que los demás utilicen nuestro código. Ahora nos pasariamos a la rama dev mediante el comando `git checkout dev` , actualizamos la rama en local con `git pull` y hacemos `git merge authentication` para integrar los cambios realizados anteriormente con la rama dev. Haríamos `git push` para subir los cambios en este caso a la rama dev. Por último, el coordinador de alguno de los subsistemas deberá hacer y aceptar un **Pull Request** de dev a master para integrar los cambios realizados en dev con la rama master.
 
-En el caso de usar una herramienta de integración continua, como TravisCI, al hacer un push a una rama o al crear un Pull Request se ejecutarían los tests de la aplicación y si el resultado no es correcto, deberíamos solucionarlo. Si además de esto contamos con despliegue automático en una plataforma como Heroku, no solo se ejecutarían los tests sino que si los pasa y el push se realiza a la rama master, habría una fase de despliegue y podríamos finalmente ver nuestra aplicación desplegada en remoto.
+En el caso de usar una herramienta de integración continua, como **TravisCI**, al hacer un **push** a una rama o al crear un **Pull Request** se ejecutarían los tests de la aplicación y si el resultado no es correcto, deberíamos solucionarlo. Si además de esto contamos con despliegue automático en una plataforma como **Heroku**, no solo se ejecutarían los tests sino que si los pasa y el **push** se realiza a la rama master, habría una fase de despliegue y podríamos finalmente ver nuestra aplicación desplegada en remoto.
 
 Para finalizar, una vez que el código esté en master, la issue se dará por cerrada automáticamente si se ha hecho lo necesario para ello en el commit o la cerraríamos manualmente para evitar confusiones.
 
