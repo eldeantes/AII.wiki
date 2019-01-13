@@ -64,6 +64,7 @@ Decide consta de 8 **módulos independientes**, los cuales no dependen de un len
 <div align="center">
   <img src="https://i.imgur.com/pdr1tQ7.png">
   <h6>Ilustración 1: Módulos de Decide</h6>
+  <br>
 </div>
 
 Como podemos observar en la ilustración, decide se divide en 8 módulos conectados entre ellos más un módulo base que se encarga de las funcionalidades comunes.
@@ -101,7 +102,6 @@ Visualizador de datos. Parte de frontend en la que mostramos de la forma más vi
 **8. Store**
 
 Se encarga de almacenar los votos cifrados.
-
 
 ## 4. Planificación del proyecto
 
@@ -159,6 +159,7 @@ Cuando sucede una incidencia, la persona que da el reporte tenía que dirigirse 
 <div align="center">
   <img src="https://i.imgur.com/xXdJCu4.png">
   <h6>Ilustración 2: Tablero de Notas</h6>
+  <br>
 </div>
 
 Aquí podemos observar primero, todo el conjunto de notas referidas a issues que ha llevado a cabo el proyecto. Como segundo, podemos ver los diferentes estados por los que pasó una Issue, el cual se representan en GitHub como tableros. Enumerados serían:
@@ -177,6 +178,7 @@ Volviendo al paso 1. La persona en esta vista, tuvo que dirigirse al tablero “
 <div align="center">
   <img width="360" height="200" src="https://i.imgur.com/zeyAgdp.png">
   <h6>Ilustración 3: Crear Nota</h6>
+  <br>
 </div>
 
 Una vez la crea pulsa “...” para convertirla en issue y poder dotarla de etiquetas que muestren la categoría, prioridades y un rol que se asigne a ella.
@@ -186,6 +188,7 @@ Una vez pasamos de nota a issue vemos lo siguiente.
 <div align="center">
   <img src="https://i.imgur.com/fouOE9d.png">
   <h6>Ilustración 4: Issue</h6>
+  <br>
 </div>
 
 Aquí debió aportarse información adicional si fue necesaria y en el apartado “Labels” se añadió cada una de las etiquetas para describir lo que hemos hablado anteriormente. Se pueden enumerar de la siguiente manera:
@@ -297,15 +300,16 @@ La forma de gestionar el repositorio de código era similar a un modelo centrali
 
 <div align="center">
   <img src="https://i.imgur.com/zfR9bgQ.png">
-  <h6>Ilustración 4: Modelo centralizado</h6>
+  <h6>Ilustración 5: Modelo centralizado</h6>
+  <br>
 </div>
-
 
 Para llevar a cabo de forma correcta la integración lo hacíamos mediante ramas. Podemos verlo de forma más clara en la Ilustración 5 con un ejemplo de nuestro subsistema. La rama principal era el “master” donde todo lo que había funcionaba y estaba correctamente integrado. Luego había otra rama de desarrollo llamada “dev” en la que se subían las funcionalidades de manera aislada y se realizaba la integración, con el objetivo de detectar fallos antes de llevarlo a master (Para llevar algo de la rama dev a la rama master se hacía mediante pull request, el cual era aceptado por un coordinador de subsistema, que normalmente era aquel que lo crea). A continuación teníamos una rama por cada subsistema, donde cada equipo trabaja de forma aislada y llevaba a cabo sus funcionalidades. Por último de forma opcional se podía crear una rama por funcionalidad para desarrollar ahí la funcionalidad concreta antes de llevarla a la del subsistema. 
 
 <div align="center">
   <img src="https://i.imgur.com/uzZSbvr.png">
-  <h6>Ilustración 5: Ramas</h6>
+  <h6>Ilustración 6: Ramas</h6>
+  <br>
 </div>
 
 ## 9. Gestión de la construcción e integración continua
@@ -326,6 +330,7 @@ El modelo de integración empleado ha sido “Sandwich” como se puede ver en l
 <div align="center">
   <img width="560" height="200" src="https://i.imgur.com/hNZPxMZ.png">
   <h6>Ilustración 7: Modelo de Integración</h6>
+  <br>
 </div>
 
 ### 9.3. Proceso
@@ -392,6 +397,7 @@ Para finalizar esta sección, comentar que aunque en un primer momento se habló
 <div align="center">
   <img src="https://i.imgur.com/I52MvUA.png">
   <h6>Ilustración 8: Mapa de herramientas</h6>
+  <br>
 </div>
 
 Las aplicaciones usadas para la gestión de la configuración han sido **Travis CI, git, GitHub y Heroku.**
