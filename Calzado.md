@@ -88,9 +88,10 @@ Una vez el encargado de la incidencia consideraba solucionado el problema, infor
 Cuando se tiene plena garantía de que el trabajo está bien hecho, se llevaban a cabo procesos de “Integración Continua” (Ver el apartado con este título) y el coordinador del subsistema al que se refería la incidencia la cerraba y la nota pasaba al estado “Done” (Ver el tablero en la ilustración x).
 
 ##Gestión de la construcción e integración continua(Calzado)
+Para llevar a cabo la construcción e integración continua hemos empleado la herramienta Travis CI. Más información en:  
 ### 1.Dependencias
 
-Para la construcción de dependencias de herramientas, cada subsistema que ha ido necesitando instalar nuevos paquetes o librerías lo ha escrito en el archivo “requirements.txt” para que los demás pudiéramos tener instalados dichos componentes también escribiendo:
+Para la construcción de dependencias de herramientas, cada subsistema que ha ido necesitando instalar nuevos paquetes o librerías lo ha escrito en el archivo “requirements.txt” para que los demás pudiéramos tener instalados dichos componentes también escribiendo: https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua
 
 `-pip -r requirements.txt`
 
@@ -98,7 +99,24 @@ o para los que usan python3
 
 `-pip3 -r requirements.txt`
 
-### 2. Estructura de Integración
+### 2. Instalación Travis CI
+Para incluir la herramienta para la construcción y pruebas de nuestro código creamos el fichero “.travis.yml” cuyo contenido se muestra a continuación.
+
+![](https://i.imgur.com/DbNgADs.png)
+
+<p align="center">
+  Ilustración 5: .travis.yml
+</p>
+
+Una vez teníamos el archivo en la raíz del repositorio, ya podíamos iniciar la build de Travis, aparecía de la siguiente manera:
+
+![](https://i.imgur.com/makZVUs.png)
+
+<p align="center">
+  Ilustración 6: Travis CI: Build
+</p>
+
+### 3. Estructura de Integración
 
 El modelo de integración empleado ha sido “Sandwich” como se puede ver en la Ilustración x. Esto ha sido así debido a los diversos módulos que componían decide y a la necesidad de realizar cambios por todos los equipos. De esta forma se fueron integrando cambios según los distintos subsistemas querían, eso sí, siempre se informaba previamente a los demás coordinadores
 
@@ -108,6 +126,6 @@ El modelo de integración empleado ha sido “Sandwich” como se puede ver en l
    Ilustración 7: Modelo de Integración
 </p>
 
-### 3. Proceso
+### 4. Proceso
 
 Tras realizar una subida a alguna de las ramas principales de cada subsistema (aunque podía usarse en otra rama si se consideraba necesario), se usaba la herramienta Travis CI para realizar las pruebas del proyecto, en caso de que los test no dieran un resultado positivo, no se debía realizar ningún merge con la rama master hasta que el error estuviera solucionado. Tras la ejecución de los test, independientemente del resultado se notifica mediante correo electrónico a cada miembro el resultado. 
