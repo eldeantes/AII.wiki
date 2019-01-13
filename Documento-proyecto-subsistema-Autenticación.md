@@ -54,7 +54,7 @@ Existen varios **tipos** de voto electrónico:
 El voto público sería el más fácil de implementar, mientras que para el voto secreto sin cifrado y con cifrado debemos tener plena confianza en los administradores y en autoridades respectivamente.
 
 ## 3. Descripción del sistema
-
+### 3.1. Sistema Decide
 Decide es un **sistema de voto electrónico** educativo que implementa un sistema básico de votación electrónica con voto secreto y criptográficamente seguro punto a punto. Además, es un **sistema modular y extensible** basado en subsistemas (módulos).
 
 Este sistema de **software libre** (código en https://github.com/wadobo/decide) aporta una implementación de referencia y permite su extensión en cualquier tecnología cumpliendo una API web básica. 
@@ -103,23 +103,53 @@ Visualizador de datos. Parte de frontend en la que mostramos de la forma más vi
 
 Se encarga de almacenar los votos cifrados.
 
+### 3.2. Cambios introducidos
+Los cambios desarrollados por nuestro subsistema son los siguientes:
+
+* Cambio de la API de autenticación
+* Funcionalidad de registro de usuarios
+* Añadir género y edad al registro
+* Permitir que el usuario pueda editar su género y edad
+* Iniciar sesión con redes sociales (Facebook, Twitter y Google)
+* Votar con redes sociales
+* Añadir nuevos templates para las páginas de autenticación y que partan de un template base.
+* Añadir CSS a las páginas del módulo de autenticación
+* Añadido menú de navegación para la aplicación
+
+
 ## 4. Planificación del proyecto
 
 Con respecto a la planificación del proyecto, se ha llevado a cabo teniendo en cuenta siempre que cada uno de los miembros del equipo tenía que encargarse de realizar un incremento. 
-Los incrementos realizados son los siguientes:
+Los incrementos realizados por cada miembro son :
 
-* e 
-* e
-* e
-* e
+* Cambio de la API de autenticación - [Rus Pegalajar, Luis](https://github.com/iNSDX)
+* Funcionalidad de registro de usuarios - [Rus Pegalajar, Luis](https://github.com/iNSDX)
+* Añadir género y edad al registro - [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+* Permitir que el usuario pueda editar su género y edad
+  * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
+  * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+* Iniciar sesión con Facebook
+  * [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
+* Iniciar sesión con Twitter
+  * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+* Iniciar sesión con Google
+  * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
+* Votar con redes sociales
+  * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
+  * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+  * [Rus Pegalajar, Luis](https://github.com/iNSDX)
+* Añadir nuevos templates para las páginas de autenticación y que partan de un template base - 
+[Borge Sánchez, Santiago](https://github.com/santiborge97)
+* Añadir CSS a las páginas del módulo de autenticación - [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
+* Añadido menú de navegación para la aplicación - [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
 
 Los deadlines seguidos internamente en el equipo son los milestones establecidos por la asignatura:
 
-* **Milestone 1 (Martes 27 de noviembre)**
+* **Milestone 1** (Martes 27 de noviembre)
 
-* **Milestone 2 (Martes 18 de diciembre)**
+* **Milestone 2** (Martes 18 de diciembre)
 
-* **Milestone 3 (Martes 14 de enero)**
+* **Milestone 3** (Martes 14 de enero)
 
 Por esto para el primer milestone debíamos tener el sistema funcionando con el primer incremento que era el registro, aunque posteriormente fuera modificado. Para el segundo milestone avanzamos significativamente con las demás iteraciones funcionales y mejoramos el primer milestone. Por último para el tercer milestone ya teníamos todos los incrementos desarrollados y el sistema funcionando correctamente.
 
