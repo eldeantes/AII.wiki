@@ -27,7 +27,7 @@
 1. [Gestión de la depuración](#7-gestión-de-la-depuración)
 1. [Gestión del código fuente](#8-gestión-del-código-fuente)
 1. [Gestión de la construcción e integración continua](#9-gestión-de-la-construcción-e-integración-continua)
-1. [Gestión de liberaciones, despliegue y entregas](#10-gestión-de-liberaciones,-despliegue-y-entregas)
+1. [Gestión de liberaciones, despliegue y entregas](#10-gestión-de-liberaciones-despliegue-y-entregas)
 1. [Mapa de herramientas](#11-mapa-de-herramientas)
 1. [Ejercicio de propuesta de cambio](#12-ejercicio-de-propuesta-de-cambio)
 1. [Conclusiones y trabajo futuro](#13-conclusiones-y-trabajo-futuro)
