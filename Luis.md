@@ -11,7 +11,8 @@
 * [Repositorio de código](https://github.com/EGC-Decide/locaste)
 * [Rama autenticación](https://github.com/EGC-Decide/locaste/tree/authentication)
 * [Sistema desplegado](https://locaste-decide.herokuapp.com)
-* [Herramienta integración continua](https://travis-ci.org/EGC-Decide/locaste) [![Build Status](https://travis-ci.org/EGC-Decide/locaste.svg?branch=master)](https://travis-ci.org/EGC-Decide/locaste) 
+* [Herramienta integración continua](https://travis-ci.org/EGC-Decide/locaste) [![Build Status](https://travis-ci.org/EGC-Decide/locaste.svg?branch=master)](https://travis-ci.org/EGC-Decide/locaste)
+* [Gitflow](https://es.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) 
 * [Trabajo en Opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/110)
 
 ***
@@ -47,7 +48,7 @@ A continuación se explicará cómo se han llevado a cabo las liberaciones, el p
   Se puede ver un ejemplo de liberación en LINK. (VERIFICAR)
   * La licencia elegida para el proyecto Decide-Locaste es una licencia de tipo copyleft, en concreto la 
     [AGPL 3.0](https://www.gnu.org/licenses/agpl-3.0.en.html). Esta licencia entre otras cosas especifica que el trabajo 
-    desarrollado a partir de código que esté bajo ella, debe seguir teniendo la misma licencia. Por lo tanto, no podemos 
+    desarrollado a partir de código que esté bajo ella debe seguir teniendo la misma licencia. Por lo tanto, no podemos 
     cambiarla ya que el proyecto parte de un fork de Decide que 
     cuenta con una licencia de este tipo.
 
