@@ -130,25 +130,41 @@ Con respecto a la planificación del proyecto, se ha llevado a cabo teniendo en 
 ### 4.1. Incrementos
 Los incrementos desarrollados por cada miembro son:
 
-* Cambio de la API de autenticación - [Rus Pegalajar, Luis](https://github.com/iNSDX)
-* Funcionalidad de registro de usuarios - [Rus Pegalajar, Luis](https://github.com/iNSDX)
-* Añadir género y edad al registro - [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+* Cambio de la API de autenticación
+  * [Rus Pegalajar, Luis](https://github.com/iNSDX)
+
+* Funcionalidad de registro de usuarios
+  * [Rus Pegalajar, Luis](https://github.com/iNSDX)
+
+* Añadir género y edad al registro
+  * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+
 * Permitir que el usuario pueda editar su género y edad
   * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
   * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+
 * Iniciar sesión con Facebook
   * [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
+
 * Iniciar sesión con Twitter
   * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
+
 * Iniciar sesión con Google
   * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
+
 * Votar con redes sociales
   * [Calzado Llamas, Ángel Manuel](https://github.com/angcallla)
   * [Mármol Fernández, Ángel María](https://github.com/eldeantes)
   * [Rus Pegalajar, Luis](https://github.com/iNSDX)
-* Añadir nuevos templates para las páginas de autenticación y que partan de un template base - [Borge Sánchez, Santiago](https://github.com/santiborge97)
-* Añadir CSS a las páginas del módulo de autenticación - [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
-* Añadido menú de navegación para la aplicación - [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
+
+* Añadir nuevos templates para las páginas de autenticación y que partan de un template base
+  * [Borge Sánchez, Santiago](https://github.com/santiborge97)
+
+* Añadir CSS a las páginas del módulo de autenticación
+  * [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
+
+* Añadido menú de navegación para la aplicación
+  * [Abreu Vázquez, Francisco Javier](https://github.com/franabreu)
 
 ### 4.2. Milestones
 Los deadlines seguidos internamente en el equipo son los milestones establecidos por la asignatura:
@@ -246,7 +262,7 @@ Se emplean las que ya trae **GitHub**, estas son:
 
 Además, se han añadido etiquetas para marcar qué subsistema está encargado de la incidencia, por lo tanto existen las siguientes:
 * auth: subsistema de autenticación.
-* cabin: subsistema de cabina de votación.
+* booth: subsistema de cabina de votación.
 * census: subsistema de censo.
 * display: subsistema de visualización.
 * postproc: subsistema de post-procesado de votos.
@@ -317,19 +333,21 @@ El título del commit no debe superar los 80 caracteres, si fuera necesario exte
 
 #### 8.1.2. Tipos
 
-* _feat_ (nueva característica)
+* feat: (nueva característica)
 
-* _fix_ (corrección de bug)
+* fix: (corrección de bug)
 
-* _docs_ (Cambios a documentación)
+* docs: (Cambios a documentación)
 
-* _style_ (formateo de código o cambios en el estilo del mismo)
+* style: (formateo de código o cambios en el estilo del mismo)
 
-* _refactor_ (Refactorización del código)
+* refactor: (Refactorización del código)
 
-* _test_ (Relacionado con tests)
+* test: (Relacionado con tests)
 
-* _chore_ (No hay cambios en el código)
+* chore: (No hay cambios en el código)
+
+Podrían usarse otros tipos pero de forma muy intuitiva (e.g. Global, un commit que afectaría a todo el proyecto) 
 
 #### 8.1.3. Frecuencia
 
