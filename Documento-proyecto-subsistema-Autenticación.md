@@ -69,41 +69,47 @@ Decide consta de 8 **módulos independientes**, los cuales no dependen de un len
 
 Como podemos observar en la ilustración, decide se divide en 8 módulos conectados entre ellos más un módulo base que se encarga de las funcionalidades comunes.
 
-A continuación, describiremos la funcionalidad de cada uno de estos módulos.
+### 3.2. Descripción de los módulos
 
-**1. Auth (autenticación)**
+A continuación, explicaremos en que consiste cada uno de estos módulos.
 
-Permite la autenticación de los votantes.
+* **Auth (autenticación)**
 
-**2. Census (censo)**
+  Permite la autenticación de los votantes.
 
-Este módulo se encarga de guardar quién puede votar y quién ha votado.
+* **Census (censo)**
 
-**3. Voting (votación)**
+  Este módulo se encarga de guardar quién puede votar y quién ha votado.
 
-En este módulo se definen las votaciones (preguntas, opciones, tipo de voto, etc).
+* **Voting (votación)**
 
-**4. Booth (cabina)**
+  En este módulo se definen las votaciones (preguntas, opciones, tipo de voto, etc).
 
-Booth se encarga de la cabina de votación en la que entrará el votante para emitir su voto.
+* **Booth (cabina)**
 
-**5. Mixnet**
+  Booth se encarga de la cabina de votación en la que entrará el votante para emitir su voto.
 
-Éste módulo se encarga de la parte criptográfica. La mixnet sería una red de ordenadores (1 a n), los cuales generan una clave compartida para cifrar votos, por lo que solo se podrán descifrar los votos, una vez todas se pongan de acuerdo. En el recuento, el votante se desliga del voto, ya que cada autoridad realiza un barajado y se lo pasa a la siguiente, anonimizando el voto.
+* **Mixnet**
 
-**6. Postproc (postproducción)**
+  Éste módulo se encarga de la parte criptográfica. La mixnet sería una red de ordenadores (1 a n), los cuales generan una 
+  clave compartida para cifrar votos, por lo que solo se podrán descifrar los votos, una vez todas se pongan de acuerdo. 
+  En el recuento, el votante se desliga del voto, ya que cada autoridad realiza un barajado y se lo pasa a la siguiente, 
+  anonimizando el voto.
 
-Realiza el postprocesado del voto, utilizando los resultados del recuento para generar un resultado coherente al tipo de votación.
+* **Postproc (postproducción)**
 
-**7. Visualizer (visualización)**
+  Realiza el postprocesado del voto, utilizando los resultados del recuento para generar un resultado coherente al tipo de 
+  votación.
 
-Visualizador de datos. Parte de frontend en la que mostramos de la forma más visual posible los resultados obtenidos.
+* **Visualizer (visualización)**
 
-**8. Store**
+  Visualizador de datos. Parte de frontend en la que mostramos de la forma más visual posible los resultados obtenidos.
 
-Se encarga de almacenar los votos cifrados.
+* **Store**
 
-### 3.2. Cambios introducidos
+  Se encarga de almacenar los votos cifrados.
+
+### 3.3. Cambios introducidos
 Los cambios desarrollados por nuestro subsistema son los siguientes:
 
 * Cambio de la API de autenticación
