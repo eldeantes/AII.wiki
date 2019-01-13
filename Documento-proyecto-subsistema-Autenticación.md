@@ -383,17 +383,35 @@ o para los que usan python3 junto a otras versiones
 
 `pip3 -r requirements.txt`
 
-### 9.2. Estructura de Integración
+### 9.2. Instalación Travis CI
+
+Para incluir la herramienta para la construcción y pruebas de nuestro código creamos el fichero “.travis.yml” cuyo contenido se muestra a continuación.
+
+<div align="center">
+  <img src="https://i.imgur.com/DbNgADs.png">
+  <h6>Ilustración 7: Archivo .travis.yml</h6>
+  <br>
+</div>
+
+Una vez teníamos el archivo en la raíz del repositorio, ya podíamos iniciar la build de Travis, aparecía de la siguiente manera:
+
+<div align="center">
+  <img src="https://i.imgur.com/makZVUs.png">
+  <h6>Ilustración 8: Travis CI: Build</h6>
+  <br>
+</div>
+
+### 9.3. Estructura de Integración
 
 El modelo de integración empleado ha sido “Sandwich” como se puede ver en la Ilustración x. Esto ha sido así debido a los diversos módulos que componían decide y a la necesidad de realizar cambios por todos los equipos. De esta forma se fueron integrando cambios según los distintos subsistemas querían, eso sí, siempre se informaba previamente a los demás coordinadores
 
 <div align="center">
   <img width="560" height="200" src="https://i.imgur.com/hNZPxMZ.png">
-  <h6>Ilustración 7: Modelo de Integración</h6>
+  <h6>Ilustración 9: Modelo de Integración</h6>
   <br>
 </div>
 
-### 9.3. Proceso
+### 9.4. Proceso
 
 Tras realizar una subida a alguna de las ramas principales de cada subsistema (aunque podía usarse en otra rama si se consideraba necesario), se usaba la herramienta **Travis CI** para realizar las pruebas del proyecto, en caso de que los test no dieran un resultado positivo, no se debía realizar ningún merge con la rama master hasta que el error estuviera solucionado. Tras la ejecución de los test, independientemente del resultado se notifica mediante correo electrónico a cada miembro el resultado. 
 
@@ -464,7 +482,7 @@ Para finalizar esta sección, comentar que aunque en un primer momento se habló
 
 <div align="center">
   <img src="https://i.imgur.com/I52MvUA.png">
-  <h6>Ilustración 8: Mapa de herramientas</h6>
+  <h6>Ilustración 10: Mapa de herramientas</h6>
   <br>
 </div>
 
