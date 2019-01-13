@@ -17,23 +17,23 @@
 ***
 
 ## Índice
-1. Resumen
-1. Introducción y contexto
-1. Planificación del proyecto
-1. Entorno de desarrollo
-1. Gestión de incidencias
-1. Gestión de la depuración
-1. Gestión del código fuente
-1. Gestión de liberaciones, despliegue y entregas
-1. Mapa de herramientas
-1. Ejercicio de propuesta de cambio
-1. Conclusiones y trabajo futuro
+1. [Resumen](#Resumen)
+1. [Introducción y contexto](#Introducción-y-contexto)
+1. [Planificación del proyecto](#Planificación-del-proyecto)
+1. [Entorno de desarrollo](#Entorno-de-desarrollo)
+1. [Gestión de incidencias](#Gestión-de-incidencias)
+1. [Gestión de la depuración](#Gestión-de-la-depuración)
+1. [Gestión del código fuente](#Gestión-del-código-fuente)
+1. [Gestión de liberaciones, despliegue y entregas](#Gestión-de-liberaciones,-despliegue-y-entregas)
+1. [Mapa de herramientas](#Mapa-de-herramientas)
+1. [Ejercicio de propuesta de cambio](#Ejercicio-de-propuesta-de-cambio)
+1. [Conclusiones y trabajo futuro](#Conclusiones-y-trabajo-futuro)
 
 ***
 
 ## Resumen
 
-Nuestro proyecto se centra en mejorar el módulo de autenticación añadiéndole nuevas funcionalidades y ofreciendo estos servicios a los demás subsistemas.
+Nuestro proyecto se centra en mejorar el módulo de autenticación añadiéndole nuevas funcionalidades y ofreciendo estos servicios a los demás subsistemas.  
 El principal problema que tenía el sistema base respecto a este módulo era que no existía la posibilidad de que una persona pudiera registrarse en la aplicación, teniendo que hacerlo el administrador. Así que, tras dar solución a este problema, seguimos añadiendo otras funcionalidades que fueran útiles para el usuario. Se han implementado solo algunas de las mejoras pensadas, por lo que hay espacio de mejora en el caso de continuar con el proyecto.
 
 ## Gestión de liberaciones, despliegue y entregas
