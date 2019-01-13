@@ -18,19 +18,19 @@
 ***
 
 ## Índice
-1. [Resumen](#Resumen)
-1. [Introducción y contexto](#Introducción-y-contexto)
-1. [Descripción del sistema](#Descripción-del-sistema)
-1. [Planificación del proyecto](#Planificación-del-proyecto)
-1. [Entorno de desarrollo](#Entorno-de-desarrollo)
-1. [Gestión de incidencias](#Gestión-de-incidencias)
-1. [Gestión de la depuración](#Gestión-de-la-depuración)
-1. [Gestión del código fuente](#Gestión-del-código-fuente)
-1. [
-1. [Gestión de liberaciones, despliegue y entregas](#Gestión-de-liberaciones,-despliegue-y-entregas)
-1. [Mapa de herramientas](#Mapa-de-herramientas)
-1. [Ejercicio de propuesta de cambio](#Ejercicio-de-propuesta-de-cambio)
-1. [Conclusiones y trabajo futuro](#Conclusiones-y-trabajo-futuro)
+1. [Resumen](#1-resumen)
+1. [Introducción y contexto](#2-introducción-y-contexto)
+1. [Descripción del sistema](#3-descripción-del-sistema)
+1. [Planificación del proyecto](#4-planificación-del-proyecto)
+1. [Entorno de desarrollo](#5-entorno-de-desarrollo)
+1. [Gestión de incidencias](#6-gestión-de-incidencias)
+1. [Gestión de la depuración](#7-gestión-de-la-depuración)
+1. [Gestión del código fuente](#8-gestión-del-código-fuente)
+1. [Gestión de la construcción e integración continua](#9-gestión-de-la-construcción-e-integración-continua)
+1. [Gestión de liberaciones, despliegue y entregas](#10-gestión-de-liberaciones,-despliegue-y-entregas)
+1. [Mapa de herramientas](#11-mapa-de-herramientas)
+1. [Ejercicio de propuesta de cambio](#12-ejercicio-de-propuesta-de-cambio)
+1. [Conclusiones y trabajo futuro](#13-conclusiones-y-trabajo-futuro)
 
 ***
 
@@ -149,7 +149,8 @@ Durante el desarrollo del proyecto cada miembro ha usado uno de los dos siguient
 
 Al tratarse de una herramienta desarrollada por GitHub, Atom no necesita ningún paquete externo para integrarse con git.
 
-## 6. Gestión de incidencias(Calzado)
+## 6. Gestión de incidencias
+
 Para todo el proceso referidos a incidencias, ya sea desde el momento en el que se reporta hasta que se finaliza, la herramienta utilizada para ello ha sido GitHub. Ahora vamos a explicar todo el ciclo de vida que se llevó a cabo. 
 
 Decir previamente que toda la información que se compartió de cara a llevar a cabo una incidencia debió ser proporcionada en Inglés. Además, el proceso llevado a cabo ha sido el mismo para la gestión de incidencias internas y externas.
@@ -238,7 +239,7 @@ Una vez el encargado de la incidencia consideraba solucionado el problema, infor
 
 Cuando se tiene plena garantía de que el trabajo está bien hecho, se llevaban a cabo procesos de “Integración Continua” (Ver el apartado con este título) y el coordinador del subsistema al que se refería la incidencia la cerraba y la nota pasaba al estado “Done” (Ver el tablero en la ilustración x).
 
-## 7. Gestión de depuración
+## 7. Gestión de la depuración
 Para la gestión de la depuración de código, hemos seguido el siguiente procedimiento:
 
 Cuando un usuario encuentra un bug en el sistema que quiera notificar, crea la Issue con los siguientes datos:
