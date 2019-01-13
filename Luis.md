@@ -9,7 +9,25 @@
 * [Rus Pegalajar, Luis](https://github.com/iNSDX): 5  
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/EGC-Decide/locaste)
+* [Rama autenticación](https://github.com/EGC-Decide/locaste/tree/authentication)
 * [Sistema desplegado](https://locaste-decide.herokuapp.com)
+* [Herramienta integración continua](https://travis-ci.org/EGC-Decide/locaste) [![Build Status](https://travis-ci.org/EGC-Decide/locaste.svg?branch=master)](https://travis-ci.org/EGC-Decide/locaste) 
+* [Trabajo en Opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/110)
+
+***
+
+## Índice
+1. Resumen
+1. Introducción y contexto
+1. Planificación del proyecto
+1. Entorno de desarrollo
+1. Gestión de incidencias
+1. Gestión de la depuración
+1. Gestión del código fuente
+1. Gestión de liberaciones, despliegue y entregas
+1. Mapa de herramientas
+1. Ejercicio de propuesta de cambio
+1. Conclusiones y trabajo futuro
 
 ***
 
